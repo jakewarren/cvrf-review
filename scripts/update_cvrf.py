@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import os
+import re
 import sys
 import glob
 import json
@@ -19,6 +20,51 @@ def has_products(data):
     vuln = data["cvrf:cvrfdoc"]["Vulnerability"]
     status = (vuln.get("ProductStatuses") or {}).get("Status") or {}
     return bool(status.get("ProductID"))
+
+
+def as_list(value):
+    return value if isinstance(value, list) else [value]
+
+
+def release_branch(product_id):
+    """Both "FortiOS-7.0.14" and the whole-branch form "FortiOS-FortiOS 7.0" give "FortiOS-7.0"."""
+    m = re.match(r"(.+?)-(?:\1 )?(\d+\.\d+)", product_id)
+    return f"{m[1]}-{m[2]}" if m else product_id
+
+
+def keep_dropped_branches(new, stored):
+    """Carry over stored versions from release branches that new no longer lists.
+
+    Fortinet drops branches from advisories without marking them unaffected.
+    """
+    new, stored = new["cvrf:cvrfdoc"], stored["cvrf:cvrfdoc"]
+    status = new["Vulnerability"]["ProductStatuses"]["Status"]
+    new_ids = as_list(status["ProductID"])
+    # Lookups need exact versions, so a whole-branch entry doesn't count as listing the branch
+    listed = {release_branch(i) for i in new_ids if i.startswith(release_branch(i))}
+    kept = [
+        i
+        for i in as_list(stored["Vulnerability"]["ProductStatuses"]["Status"]["ProductID"])
+        if i not in new_ids and release_branch(i) not in listed
+    ]
+    if not kept:
+        return
+    status["ProductID"] = new_ids + kept
+
+    vendor = new["ProductTree"]["Branch"]
+    vendor["Branch"] = as_list(vendor["Branch"])
+    products = {p["@Name"]: p for p in vendor["Branch"]}
+    for product in as_list(stored["ProductTree"]["Branch"]["Branch"]):
+        versions = [
+            v for v in as_list(product["Branch"]) if v["FullProductName"]["@ProductID"] in kept
+        ]
+        if not versions:
+            continue
+        if product["@Name"] in products:
+            match = products[product["@Name"]]
+            match["Branch"] = as_list(match["Branch"]) + versions
+        else:
+            vendor["Branch"].append({**product, "Branch": versions})
 
 
 def main(refresh=False):
@@ -103,6 +149,15 @@ def main(refresh=False):
         try:
             data = xmltodict.parse(cvrf_resp.text)
             new_has_products = has_products(data)
+            if existing:
+                with open(out_path, encoding="utf-8") as f:
+                    stored = json.load(f)
+                if has_products(stored):
+                    if not new_has_products:
+                        print(f"Keeping {out_path}, new version has no product list")
+                        time.sleep(SLEEP_SECONDS)
+                        continue
+                    keep_dropped_branches(data, stored)
         except ET.ParseError as e:
             print(f"Error: XML parse error for {vuln_id}: Malformed XML")
             failed_advisories.append((vuln_id, "XML parse error"))
@@ -113,12 +168,6 @@ def main(refresh=False):
             failed_advisories.append((vuln_id, f"Parse error: {type(e).__name__}"))
             time.sleep(SLEEP_SECONDS)
             continue
-        if existing and not new_has_products:
-            with open(out_path, encoding="utf-8") as f:
-                if has_products(json.load(f)):
-                    print(f"Keeping {out_path}, new version has no product list")
-                    time.sleep(SLEEP_SECONDS)
-                    continue
         os.makedirs(os.path.dirname(out_path), exist_ok=True)
         try:
             with open(out_path, "w", encoding="utf-8") as f:
