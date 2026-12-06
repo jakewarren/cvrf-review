@@ -13,27 +13,75 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiSandbox 5.2",
+              "@Name": "5.0.2",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiSandbox FortiSandbox 5.2",
-                "@ProductID": "FortiSandbox-FortiSandbox 5.2"
+                "#text": "FortiSandbox 5.0.2",
+                "@ProductID": "FortiSandbox-5.0.2"
               }
             },
             {
-              "@Name": "FortiSandbox 5.0",
+              "@Name": "5.0.1",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiSandbox FortiSandbox 5.0",
-                "@ProductID": "FortiSandbox-FortiSandbox 5.0"
+                "#text": "FortiSandbox 5.0.1",
+                "@ProductID": "FortiSandbox-5.0.1"
               }
             },
             {
-              "@Name": "FortiSandbox 4.4",
+              "@Name": "5.0.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiSandbox FortiSandbox 4.4",
-                "@ProductID": "FortiSandbox-FortiSandbox 4.4"
+                "#text": "FortiSandbox 5.0.0",
+                "@ProductID": "FortiSandbox-5.0.0"
+              }
+            },
+            {
+              "@Name": "4.4.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiSandbox 4.4.8",
+                "@ProductID": "FortiSandbox-4.4.8"
+              }
+            },
+            {
+              "@Name": "4.4.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiSandbox 4.4.7",
+                "@ProductID": "FortiSandbox-4.4.7"
+              }
+            },
+            {
+              "@Name": "4.4.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiSandbox 4.4.6",
+                "@ProductID": "FortiSandbox-4.4.6"
+              }
+            },
+            {
+              "@Name": "4.4.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiSandbox 4.4.5",
+                "@ProductID": "FortiSandbox-4.4.5"
+              }
+            },
+            {
+              "@Name": "4.4.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiSandbox 4.4.4",
+                "@ProductID": "FortiSandbox-4.4.4"
+              }
+            },
+            {
+              "@Name": "4.4.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiSandbox 4.4.3",
+                "@ProductID": "FortiSandbox-4.4.3"
               }
             }
           ]
@@ -44,7 +92,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "7.7",
+          "BaseScoreV3": "8.6",
+          "TemporalScoreV3": "7.7",
           "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L/E:P/RL:O/RC:C"
         }
       },
@@ -52,9 +101,15 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiSandbox-FortiSandbox 5.2",
-            "FortiSandbox-FortiSandbox 5.0",
-            "FortiSandbox-FortiSandbox 4.4"
+            "FortiSandbox-5.0.2",
+            "FortiSandbox-5.0.1",
+            "FortiSandbox-5.0.0",
+            "FortiSandbox-4.4.8",
+            "FortiSandbox-4.4.7",
+            "FortiSandbox-4.4.6",
+            "FortiSandbox-4.4.5",
+            "FortiSandbox-4.4.4",
+            "FortiSandbox-4.4.3"
           ]
         }
       },
@@ -77,7 +132,7 @@
     "cvrf:DocumentNotes": {
       "cvrf:Note": [
         {
-          "#text": "An Exposure of Resource to Wrong Sphere vulnerability [CWE-668] in FortiSanbox may allow an unauthenticated attacker to access the VNC server of VMs performing scanning via network requests.",
+          "#text": "An Exposure of Resource to Wrong Sphere vulnerability [CWE-668] in FortiSandbox may allow an unauthenticated attacker to access the VNC server of VMs performing scanning via network requests.",
           "@Ordinal": "1",
           "@Title": "Summary",
           "@Type": "Summary"
@@ -116,7 +171,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-07-14T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

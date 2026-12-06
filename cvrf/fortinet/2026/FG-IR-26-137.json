@@ -14,51 +14,483 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiAnalyzer 8.0",
+                "@Name": "7.6.4",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAnalyzer FortiAnalyzer 8.0",
-                  "@ProductID": "FortiAnalyzer-FortiAnalyzer 8.0"
+                  "#text": "FortiAnalyzer 7.6.4",
+                  "@ProductID": "FortiAnalyzer-7.6.4"
                 }
               },
               {
-                "@Name": "FortiAnalyzer 7.6",
+                "@Name": "7.6.3",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAnalyzer FortiAnalyzer 7.6",
-                  "@ProductID": "FortiAnalyzer-FortiAnalyzer 7.6"
+                  "#text": "FortiAnalyzer 7.6.3",
+                  "@ProductID": "FortiAnalyzer-7.6.3"
                 }
               },
               {
-                "@Name": "FortiAnalyzer 7.4",
+                "@Name": "7.6.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAnalyzer FortiAnalyzer 7.4",
-                  "@ProductID": "FortiAnalyzer-FortiAnalyzer 7.4"
+                  "#text": "FortiAnalyzer 7.6.2",
+                  "@ProductID": "FortiAnalyzer-7.6.2"
                 }
               },
               {
-                "@Name": "FortiAnalyzer 7.2",
+                "@Name": "7.6.1",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAnalyzer FortiAnalyzer 7.2",
-                  "@ProductID": "FortiAnalyzer-FortiAnalyzer 7.2"
+                  "#text": "FortiAnalyzer 7.6.1",
+                  "@ProductID": "FortiAnalyzer-7.6.1"
                 }
               },
               {
-                "@Name": "FortiAnalyzer 7.0",
+                "@Name": "7.6.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAnalyzer FortiAnalyzer 7.0",
-                  "@ProductID": "FortiAnalyzer-FortiAnalyzer 7.0"
+                  "#text": "FortiAnalyzer 7.6.0",
+                  "@ProductID": "FortiAnalyzer-7.6.0"
                 }
               },
               {
-                "@Name": "FortiAnalyzer 6.4",
+                "@Name": "7.4.8",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAnalyzer FortiAnalyzer 6.4",
-                  "@ProductID": "FortiAnalyzer-FortiAnalyzer 6.4"
+                  "#text": "FortiAnalyzer 7.4.8",
+                  "@ProductID": "FortiAnalyzer-7.4.8"
+                }
+              },
+              {
+                "@Name": "7.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.4.7",
+                  "@ProductID": "FortiAnalyzer-7.4.7"
+                }
+              },
+              {
+                "@Name": "7.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.4.6",
+                  "@ProductID": "FortiAnalyzer-7.4.6"
+                }
+              },
+              {
+                "@Name": "7.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.4.5",
+                  "@ProductID": "FortiAnalyzer-7.4.5"
+                }
+              },
+              {
+                "@Name": "7.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.4.4",
+                  "@ProductID": "FortiAnalyzer-7.4.4"
+                }
+              },
+              {
+                "@Name": "7.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.4.3",
+                  "@ProductID": "FortiAnalyzer-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.4.2",
+                  "@ProductID": "FortiAnalyzer-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.4.1",
+                  "@ProductID": "FortiAnalyzer-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.4.0",
+                  "@ProductID": "FortiAnalyzer-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.12",
+                  "@ProductID": "FortiAnalyzer-7.2.12"
+                }
+              },
+              {
+                "@Name": "7.2.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.11",
+                  "@ProductID": "FortiAnalyzer-7.2.11"
+                }
+              },
+              {
+                "@Name": "7.2.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.10",
+                  "@ProductID": "FortiAnalyzer-7.2.10"
+                }
+              },
+              {
+                "@Name": "7.2.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.9",
+                  "@ProductID": "FortiAnalyzer-7.2.9"
+                }
+              },
+              {
+                "@Name": "7.2.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.8",
+                  "@ProductID": "FortiAnalyzer-7.2.8"
+                }
+              },
+              {
+                "@Name": "7.2.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.7",
+                  "@ProductID": "FortiAnalyzer-7.2.7"
+                }
+              },
+              {
+                "@Name": "7.2.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.6",
+                  "@ProductID": "FortiAnalyzer-7.2.6"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.5",
+                  "@ProductID": "FortiAnalyzer-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.4",
+                  "@ProductID": "FortiAnalyzer-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.3",
+                  "@ProductID": "FortiAnalyzer-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.2",
+                  "@ProductID": "FortiAnalyzer-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.1",
+                  "@ProductID": "FortiAnalyzer-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.2.0",
+                  "@ProductID": "FortiAnalyzer-7.2.0"
+                }
+              },
+              {
+                "@Name": "7.0.16",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.16",
+                  "@ProductID": "FortiAnalyzer-7.0.16"
+                }
+              },
+              {
+                "@Name": "7.0.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.15",
+                  "@ProductID": "FortiAnalyzer-7.0.15"
+                }
+              },
+              {
+                "@Name": "7.0.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.14",
+                  "@ProductID": "FortiAnalyzer-7.0.14"
+                }
+              },
+              {
+                "@Name": "7.0.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.13",
+                  "@ProductID": "FortiAnalyzer-7.0.13"
+                }
+              },
+              {
+                "@Name": "7.0.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.12",
+                  "@ProductID": "FortiAnalyzer-7.0.12"
+                }
+              },
+              {
+                "@Name": "7.0.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.11",
+                  "@ProductID": "FortiAnalyzer-7.0.11"
+                }
+              },
+              {
+                "@Name": "7.0.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.10",
+                  "@ProductID": "FortiAnalyzer-7.0.10"
+                }
+              },
+              {
+                "@Name": "7.0.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.9",
+                  "@ProductID": "FortiAnalyzer-7.0.9"
+                }
+              },
+              {
+                "@Name": "7.0.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.8",
+                  "@ProductID": "FortiAnalyzer-7.0.8"
+                }
+              },
+              {
+                "@Name": "7.0.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.7",
+                  "@ProductID": "FortiAnalyzer-7.0.7"
+                }
+              },
+              {
+                "@Name": "7.0.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.6",
+                  "@ProductID": "FortiAnalyzer-7.0.6"
+                }
+              },
+              {
+                "@Name": "7.0.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.5",
+                  "@ProductID": "FortiAnalyzer-7.0.5"
+                }
+              },
+              {
+                "@Name": "7.0.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.4",
+                  "@ProductID": "FortiAnalyzer-7.0.4"
+                }
+              },
+              {
+                "@Name": "7.0.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.3",
+                  "@ProductID": "FortiAnalyzer-7.0.3"
+                }
+              },
+              {
+                "@Name": "7.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.2",
+                  "@ProductID": "FortiAnalyzer-7.0.2"
+                }
+              },
+              {
+                "@Name": "7.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.1",
+                  "@ProductID": "FortiAnalyzer-7.0.1"
+                }
+              },
+              {
+                "@Name": "7.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.0.0",
+                  "@ProductID": "FortiAnalyzer-7.0.0"
+                }
+              },
+              {
+                "@Name": "6.4.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.15",
+                  "@ProductID": "FortiAnalyzer-6.4.15"
+                }
+              },
+              {
+                "@Name": "6.4.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.14",
+                  "@ProductID": "FortiAnalyzer-6.4.14"
+                }
+              },
+              {
+                "@Name": "6.4.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.13",
+                  "@ProductID": "FortiAnalyzer-6.4.13"
+                }
+              },
+              {
+                "@Name": "6.4.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.12",
+                  "@ProductID": "FortiAnalyzer-6.4.12"
+                }
+              },
+              {
+                "@Name": "6.4.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.11",
+                  "@ProductID": "FortiAnalyzer-6.4.11"
+                }
+              },
+              {
+                "@Name": "6.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.10",
+                  "@ProductID": "FortiAnalyzer-6.4.10"
+                }
+              },
+              {
+                "@Name": "6.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.9",
+                  "@ProductID": "FortiAnalyzer-6.4.9"
+                }
+              },
+              {
+                "@Name": "6.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.8",
+                  "@ProductID": "FortiAnalyzer-6.4.8"
+                }
+              },
+              {
+                "@Name": "6.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.7",
+                  "@ProductID": "FortiAnalyzer-6.4.7"
+                }
+              },
+              {
+                "@Name": "6.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.6",
+                  "@ProductID": "FortiAnalyzer-6.4.6"
+                }
+              },
+              {
+                "@Name": "6.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.5",
+                  "@ProductID": "FortiAnalyzer-6.4.5"
+                }
+              },
+              {
+                "@Name": "6.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.4",
+                  "@ProductID": "FortiAnalyzer-6.4.4"
+                }
+              },
+              {
+                "@Name": "6.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.3",
+                  "@ProductID": "FortiAnalyzer-6.4.3"
+                }
+              },
+              {
+                "@Name": "6.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.2",
+                  "@ProductID": "FortiAnalyzer-6.4.2"
+                }
+              },
+              {
+                "@Name": "6.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.1",
+                  "@ProductID": "FortiAnalyzer-6.4.1"
+                }
+              },
+              {
+                "@Name": "6.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 6.4.0",
+                  "@ProductID": "FortiAnalyzer-6.4.0"
                 }
               }
             ]
@@ -68,51 +500,483 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiManager 8.0",
+                "@Name": "7.6.4",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 8.0",
-                  "@ProductID": "FortiManager-FortiManager 8.0"
+                  "#text": "FortiManager 7.6.4",
+                  "@ProductID": "FortiManager-7.6.4"
                 }
               },
               {
-                "@Name": "FortiManager 7.6",
+                "@Name": "7.6.3",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 7.6",
-                  "@ProductID": "FortiManager-FortiManager 7.6"
+                  "#text": "FortiManager 7.6.3",
+                  "@ProductID": "FortiManager-7.6.3"
                 }
               },
               {
-                "@Name": "FortiManager 7.4",
+                "@Name": "7.6.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 7.4",
-                  "@ProductID": "FortiManager-FortiManager 7.4"
+                  "#text": "FortiManager 7.6.2",
+                  "@ProductID": "FortiManager-7.6.2"
                 }
               },
               {
-                "@Name": "FortiManager 7.2",
+                "@Name": "7.6.1",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 7.2",
-                  "@ProductID": "FortiManager-FortiManager 7.2"
+                  "#text": "FortiManager 7.6.1",
+                  "@ProductID": "FortiManager-7.6.1"
                 }
               },
               {
-                "@Name": "FortiManager 7.0",
+                "@Name": "7.6.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 7.0",
-                  "@ProductID": "FortiManager-FortiManager 7.0"
+                  "#text": "FortiManager 7.6.0",
+                  "@ProductID": "FortiManager-7.6.0"
                 }
               },
               {
-                "@Name": "FortiManager 6.4",
+                "@Name": "7.4.8",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 6.4",
-                  "@ProductID": "FortiManager-FortiManager 6.4"
+                  "#text": "FortiManager 7.4.8",
+                  "@ProductID": "FortiManager-7.4.8"
+                }
+              },
+              {
+                "@Name": "7.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.7",
+                  "@ProductID": "FortiManager-7.4.7"
+                }
+              },
+              {
+                "@Name": "7.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.6",
+                  "@ProductID": "FortiManager-7.4.6"
+                }
+              },
+              {
+                "@Name": "7.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.5",
+                  "@ProductID": "FortiManager-7.4.5"
+                }
+              },
+              {
+                "@Name": "7.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.4",
+                  "@ProductID": "FortiManager-7.4.4"
+                }
+              },
+              {
+                "@Name": "7.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.3",
+                  "@ProductID": "FortiManager-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.2",
+                  "@ProductID": "FortiManager-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.1",
+                  "@ProductID": "FortiManager-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.0",
+                  "@ProductID": "FortiManager-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.12",
+                  "@ProductID": "FortiManager-7.2.12"
+                }
+              },
+              {
+                "@Name": "7.2.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.11",
+                  "@ProductID": "FortiManager-7.2.11"
+                }
+              },
+              {
+                "@Name": "7.2.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.10",
+                  "@ProductID": "FortiManager-7.2.10"
+                }
+              },
+              {
+                "@Name": "7.2.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.9",
+                  "@ProductID": "FortiManager-7.2.9"
+                }
+              },
+              {
+                "@Name": "7.2.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.8",
+                  "@ProductID": "FortiManager-7.2.8"
+                }
+              },
+              {
+                "@Name": "7.2.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.7",
+                  "@ProductID": "FortiManager-7.2.7"
+                }
+              },
+              {
+                "@Name": "7.2.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.6",
+                  "@ProductID": "FortiManager-7.2.6"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.5",
+                  "@ProductID": "FortiManager-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.4",
+                  "@ProductID": "FortiManager-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.3",
+                  "@ProductID": "FortiManager-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.2",
+                  "@ProductID": "FortiManager-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.1",
+                  "@ProductID": "FortiManager-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.0",
+                  "@ProductID": "FortiManager-7.2.0"
+                }
+              },
+              {
+                "@Name": "7.0.16",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.16",
+                  "@ProductID": "FortiManager-7.0.16"
+                }
+              },
+              {
+                "@Name": "7.0.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.15",
+                  "@ProductID": "FortiManager-7.0.15"
+                }
+              },
+              {
+                "@Name": "7.0.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.14",
+                  "@ProductID": "FortiManager-7.0.14"
+                }
+              },
+              {
+                "@Name": "7.0.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.13",
+                  "@ProductID": "FortiManager-7.0.13"
+                }
+              },
+              {
+                "@Name": "7.0.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.12",
+                  "@ProductID": "FortiManager-7.0.12"
+                }
+              },
+              {
+                "@Name": "7.0.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.11",
+                  "@ProductID": "FortiManager-7.0.11"
+                }
+              },
+              {
+                "@Name": "7.0.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.10",
+                  "@ProductID": "FortiManager-7.0.10"
+                }
+              },
+              {
+                "@Name": "7.0.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.9",
+                  "@ProductID": "FortiManager-7.0.9"
+                }
+              },
+              {
+                "@Name": "7.0.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.8",
+                  "@ProductID": "FortiManager-7.0.8"
+                }
+              },
+              {
+                "@Name": "7.0.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.7",
+                  "@ProductID": "FortiManager-7.0.7"
+                }
+              },
+              {
+                "@Name": "7.0.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.6",
+                  "@ProductID": "FortiManager-7.0.6"
+                }
+              },
+              {
+                "@Name": "7.0.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.5",
+                  "@ProductID": "FortiManager-7.0.5"
+                }
+              },
+              {
+                "@Name": "7.0.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.4",
+                  "@ProductID": "FortiManager-7.0.4"
+                }
+              },
+              {
+                "@Name": "7.0.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.3",
+                  "@ProductID": "FortiManager-7.0.3"
+                }
+              },
+              {
+                "@Name": "7.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.2",
+                  "@ProductID": "FortiManager-7.0.2"
+                }
+              },
+              {
+                "@Name": "7.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.1",
+                  "@ProductID": "FortiManager-7.0.1"
+                }
+              },
+              {
+                "@Name": "7.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.0.0",
+                  "@ProductID": "FortiManager-7.0.0"
+                }
+              },
+              {
+                "@Name": "6.4.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.15",
+                  "@ProductID": "FortiManager-6.4.15"
+                }
+              },
+              {
+                "@Name": "6.4.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.14",
+                  "@ProductID": "FortiManager-6.4.14"
+                }
+              },
+              {
+                "@Name": "6.4.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.13",
+                  "@ProductID": "FortiManager-6.4.13"
+                }
+              },
+              {
+                "@Name": "6.4.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.12",
+                  "@ProductID": "FortiManager-6.4.12"
+                }
+              },
+              {
+                "@Name": "6.4.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.11",
+                  "@ProductID": "FortiManager-6.4.11"
+                }
+              },
+              {
+                "@Name": "6.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.10",
+                  "@ProductID": "FortiManager-6.4.10"
+                }
+              },
+              {
+                "@Name": "6.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.9",
+                  "@ProductID": "FortiManager-6.4.9"
+                }
+              },
+              {
+                "@Name": "6.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.8",
+                  "@ProductID": "FortiManager-6.4.8"
+                }
+              },
+              {
+                "@Name": "6.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.7",
+                  "@ProductID": "FortiManager-6.4.7"
+                }
+              },
+              {
+                "@Name": "6.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.6",
+                  "@ProductID": "FortiManager-6.4.6"
+                }
+              },
+              {
+                "@Name": "6.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.5",
+                  "@ProductID": "FortiManager-6.4.5"
+                }
+              },
+              {
+                "@Name": "6.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.4",
+                  "@ProductID": "FortiManager-6.4.4"
+                }
+              },
+              {
+                "@Name": "6.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.3",
+                  "@ProductID": "FortiManager-6.4.3"
+                }
+              },
+              {
+                "@Name": "6.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.2",
+                  "@ProductID": "FortiManager-6.4.2"
+                }
+              },
+              {
+                "@Name": "6.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.1",
+                  "@ProductID": "FortiManager-6.4.1"
+                }
+              },
+              {
+                "@Name": "6.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 6.4.0",
+                  "@ProductID": "FortiManager-6.4.0"
                 }
               }
             ]
@@ -132,18 +996,126 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiAnalyzer-FortiAnalyzer 8.0",
-            "FortiAnalyzer-FortiAnalyzer 7.6",
-            "FortiAnalyzer-FortiAnalyzer 7.4",
-            "FortiAnalyzer-FortiAnalyzer 7.2",
-            "FortiAnalyzer-FortiAnalyzer 7.0",
-            "FortiAnalyzer-FortiAnalyzer 6.4",
-            "FortiManager-FortiManager 8.0",
-            "FortiManager-FortiManager 7.6",
-            "FortiManager-FortiManager 7.4",
-            "FortiManager-FortiManager 7.2",
-            "FortiManager-FortiManager 7.0",
-            "FortiManager-FortiManager 6.4"
+            "FortiAnalyzer-7.6.4",
+            "FortiAnalyzer-7.6.3",
+            "FortiAnalyzer-7.6.2",
+            "FortiAnalyzer-7.6.1",
+            "FortiAnalyzer-7.6.0",
+            "FortiAnalyzer-7.4.8",
+            "FortiAnalyzer-7.4.7",
+            "FortiAnalyzer-7.4.6",
+            "FortiAnalyzer-7.4.5",
+            "FortiAnalyzer-7.4.4",
+            "FortiAnalyzer-7.4.3",
+            "FortiAnalyzer-7.4.2",
+            "FortiAnalyzer-7.4.1",
+            "FortiAnalyzer-7.4.0",
+            "FortiAnalyzer-7.2.12",
+            "FortiAnalyzer-7.2.11",
+            "FortiAnalyzer-7.2.10",
+            "FortiAnalyzer-7.2.9",
+            "FortiAnalyzer-7.2.8",
+            "FortiAnalyzer-7.2.7",
+            "FortiAnalyzer-7.2.6",
+            "FortiAnalyzer-7.2.5",
+            "FortiAnalyzer-7.2.4",
+            "FortiAnalyzer-7.2.3",
+            "FortiAnalyzer-7.2.2",
+            "FortiAnalyzer-7.2.1",
+            "FortiAnalyzer-7.2.0",
+            "FortiAnalyzer-7.0.16",
+            "FortiAnalyzer-7.0.15",
+            "FortiAnalyzer-7.0.14",
+            "FortiAnalyzer-7.0.13",
+            "FortiAnalyzer-7.0.12",
+            "FortiAnalyzer-7.0.11",
+            "FortiAnalyzer-7.0.10",
+            "FortiAnalyzer-7.0.9",
+            "FortiAnalyzer-7.0.8",
+            "FortiAnalyzer-7.0.7",
+            "FortiAnalyzer-7.0.6",
+            "FortiAnalyzer-7.0.5",
+            "FortiAnalyzer-7.0.4",
+            "FortiAnalyzer-7.0.3",
+            "FortiAnalyzer-7.0.2",
+            "FortiAnalyzer-7.0.1",
+            "FortiAnalyzer-7.0.0",
+            "FortiAnalyzer-6.4.15",
+            "FortiAnalyzer-6.4.14",
+            "FortiAnalyzer-6.4.13",
+            "FortiAnalyzer-6.4.12",
+            "FortiAnalyzer-6.4.11",
+            "FortiAnalyzer-6.4.10",
+            "FortiAnalyzer-6.4.9",
+            "FortiAnalyzer-6.4.8",
+            "FortiAnalyzer-6.4.7",
+            "FortiAnalyzer-6.4.6",
+            "FortiAnalyzer-6.4.5",
+            "FortiAnalyzer-6.4.4",
+            "FortiAnalyzer-6.4.3",
+            "FortiAnalyzer-6.4.2",
+            "FortiAnalyzer-6.4.1",
+            "FortiAnalyzer-6.4.0",
+            "FortiManager-7.6.4",
+            "FortiManager-7.6.3",
+            "FortiManager-7.6.2",
+            "FortiManager-7.6.1",
+            "FortiManager-7.6.0",
+            "FortiManager-7.4.8",
+            "FortiManager-7.4.7",
+            "FortiManager-7.4.6",
+            "FortiManager-7.4.5",
+            "FortiManager-7.4.4",
+            "FortiManager-7.4.3",
+            "FortiManager-7.4.2",
+            "FortiManager-7.4.1",
+            "FortiManager-7.4.0",
+            "FortiManager-7.2.12",
+            "FortiManager-7.2.11",
+            "FortiManager-7.2.10",
+            "FortiManager-7.2.9",
+            "FortiManager-7.2.8",
+            "FortiManager-7.2.7",
+            "FortiManager-7.2.6",
+            "FortiManager-7.2.5",
+            "FortiManager-7.2.4",
+            "FortiManager-7.2.3",
+            "FortiManager-7.2.2",
+            "FortiManager-7.2.1",
+            "FortiManager-7.2.0",
+            "FortiManager-7.0.16",
+            "FortiManager-7.0.15",
+            "FortiManager-7.0.14",
+            "FortiManager-7.0.13",
+            "FortiManager-7.0.12",
+            "FortiManager-7.0.11",
+            "FortiManager-7.0.10",
+            "FortiManager-7.0.9",
+            "FortiManager-7.0.8",
+            "FortiManager-7.0.7",
+            "FortiManager-7.0.6",
+            "FortiManager-7.0.5",
+            "FortiManager-7.0.4",
+            "FortiManager-7.0.3",
+            "FortiManager-7.0.2",
+            "FortiManager-7.0.1",
+            "FortiManager-7.0.0",
+            "FortiManager-6.4.15",
+            "FortiManager-6.4.14",
+            "FortiManager-6.4.13",
+            "FortiManager-6.4.12",
+            "FortiManager-6.4.11",
+            "FortiManager-6.4.10",
+            "FortiManager-6.4.9",
+            "FortiManager-6.4.8",
+            "FortiManager-6.4.7",
+            "FortiManager-6.4.6",
+            "FortiManager-6.4.5",
+            "FortiManager-6.4.4",
+            "FortiManager-6.4.3",
+            "FortiManager-6.4.2",
+            "FortiManager-6.4.1",
+            "FortiManager-6.4.0"
           ]
         }
       },
@@ -210,7 +1182,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-05-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

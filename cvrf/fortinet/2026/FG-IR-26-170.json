@@ -13,19 +13,59 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiMonitorOnSight 7.2",
+              "@Name": "7.2.7",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiMonitorOnSight FortiMonitorOnSight 7.2",
-                "@ProductID": "FortiMonitorOnSight-FortiMonitorOnSight 7.2"
+                "#text": "FortiMonitorOnSight 7.2.7",
+                "@ProductID": "FortiMonitorOnSight-7.2.7"
               }
             },
             {
-              "@Name": "FortiMonitorOnSight 7.2",
+              "@Name": "7.2.6",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiMonitorOnSight FortiMonitorOnSight 7.2",
-                "@ProductID": "FortiMonitorOnSight-FortiMonitorOnSight 7.2"
+                "#text": "FortiMonitorOnSight 7.2.6",
+                "@ProductID": "FortiMonitorOnSight-7.2.6"
+              }
+            },
+            {
+              "@Name": "7.2.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMonitorOnSight 7.2.5",
+                "@ProductID": "FortiMonitorOnSight-7.2.5"
+              }
+            },
+            {
+              "@Name": "7.2.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMonitorOnSight 7.2.4",
+                "@ProductID": "FortiMonitorOnSight-7.2.4"
+              }
+            },
+            {
+              "@Name": "7.2.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMonitorOnSight 7.2.2",
+                "@ProductID": "FortiMonitorOnSight-7.2.2"
+              }
+            },
+            {
+              "@Name": "7.2.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMonitorOnSight 7.2.1",
+                "@ProductID": "FortiMonitorOnSight-7.2.1"
+              }
+            },
+            {
+              "@Name": "7.2.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMonitorOnSight 7.2.0",
+                "@ProductID": "FortiMonitorOnSight-7.2.0"
               }
             }
           ]
@@ -36,7 +76,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "9.6",
+          "BaseScoreV3": "9.8",
+          "TemporalScoreV3": "9.1",
           "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
         }
       },
@@ -44,8 +85,13 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiMonitorOnSight-FortiMonitorOnSight 7.2",
-            "FortiMonitorOnSight-FortiMonitorOnSight 7.2"
+            "FortiMonitorOnSight-7.2.7",
+            "FortiMonitorOnSight-7.2.6",
+            "FortiMonitorOnSight-7.2.5",
+            "FortiMonitorOnSight-7.2.4",
+            "FortiMonitorOnSight-7.2.2",
+            "FortiMonitorOnSight-7.2.1",
+            "FortiMonitorOnSight-7.2.0"
           ]
         }
       },
@@ -107,7 +153,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-09-08T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

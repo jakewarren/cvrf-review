@@ -14,27 +14,171 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiSandbox 5.2",
+                "@Name": "5.2.1",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiSandbox FortiSandbox 5.2",
-                  "@ProductID": "FortiSandbox-FortiSandbox 5.2"
+                  "#text": "FortiSandbox 5.2.1",
+                  "@ProductID": "FortiSandbox-5.2.1"
                 }
               },
               {
-                "@Name": "FortiSandbox 5.0",
+                "@Name": "5.2.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiSandbox FortiSandbox 5.0",
-                  "@ProductID": "FortiSandbox-FortiSandbox 5.0"
+                  "#text": "FortiSandbox 5.2.0",
+                  "@ProductID": "FortiSandbox-5.2.0"
                 }
               },
               {
-                "@Name": "FortiSandbox 4.4",
+                "@Name": "5.0.6",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiSandbox FortiSandbox 4.4",
-                  "@ProductID": "FortiSandbox-FortiSandbox 4.4"
+                  "#text": "FortiSandbox 5.0.6",
+                  "@ProductID": "FortiSandbox-5.0.6"
+                }
+              },
+              {
+                "@Name": "5.0.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 5.0.5",
+                  "@ProductID": "FortiSandbox-5.0.5"
+                }
+              },
+              {
+                "@Name": "5.0.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 5.0.4",
+                  "@ProductID": "FortiSandbox-5.0.4"
+                }
+              },
+              {
+                "@Name": "5.0.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 5.0.3",
+                  "@ProductID": "FortiSandbox-5.0.3"
+                }
+              },
+              {
+                "@Name": "5.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 5.0.2",
+                  "@ProductID": "FortiSandbox-5.0.2"
+                }
+              },
+              {
+                "@Name": "5.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 5.0.1",
+                  "@ProductID": "FortiSandbox-5.0.1"
+                }
+              },
+              {
+                "@Name": "5.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 5.0.0",
+                  "@ProductID": "FortiSandbox-5.0.0"
+                }
+              },
+              {
+                "@Name": "4.4.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.11",
+                  "@ProductID": "FortiSandbox-4.4.11"
+                }
+              },
+              {
+                "@Name": "4.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.10",
+                  "@ProductID": "FortiSandbox-4.4.10"
+                }
+              },
+              {
+                "@Name": "4.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.9",
+                  "@ProductID": "FortiSandbox-4.4.9"
+                }
+              },
+              {
+                "@Name": "4.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.8",
+                  "@ProductID": "FortiSandbox-4.4.8"
+                }
+              },
+              {
+                "@Name": "4.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.7",
+                  "@ProductID": "FortiSandbox-4.4.7"
+                }
+              },
+              {
+                "@Name": "4.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.6",
+                  "@ProductID": "FortiSandbox-4.4.6"
+                }
+              },
+              {
+                "@Name": "4.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.5",
+                  "@ProductID": "FortiSandbox-4.4.5"
+                }
+              },
+              {
+                "@Name": "4.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.4",
+                  "@ProductID": "FortiSandbox-4.4.4"
+                }
+              },
+              {
+                "@Name": "4.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.3",
+                  "@ProductID": "FortiSandbox-4.4.3"
+                }
+              },
+              {
+                "@Name": "4.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.2",
+                  "@ProductID": "FortiSandbox-4.4.2"
+                }
+              },
+              {
+                "@Name": "4.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.1",
+                  "@ProductID": "FortiSandbox-4.4.1"
+                }
+              },
+              {
+                "@Name": "4.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox 4.4.0",
+                  "@ProductID": "FortiSandbox-4.4.0"
                 }
               }
             ]
@@ -44,27 +188,163 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiSandbox Cloud 5.2",
+                "@Name": "5.2.1",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiSandbox Cloud FortiSandbox Cloud 5.2",
-                  "@ProductID": "FortiSandbox Cloud-FortiSandbox Cloud 5.2"
+                  "#text": "FortiSandbox Cloud 5.2.1",
+                  "@ProductID": "FortiSandbox Cloud-5.2.1"
                 }
               },
               {
-                "@Name": "FortiSandbox Cloud 5.0",
+                "@Name": "5.2.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiSandbox Cloud FortiSandbox Cloud 5.0",
-                  "@ProductID": "FortiSandbox Cloud-FortiSandbox Cloud 5.0"
+                  "#text": "FortiSandbox Cloud 5.2.0",
+                  "@ProductID": "FortiSandbox Cloud-5.2.0"
                 }
               },
               {
-                "@Name": "FortiSandbox Cloud 4.4",
+                "@Name": "5.0.6",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiSandbox Cloud FortiSandbox Cloud 4.4",
-                  "@ProductID": "FortiSandbox Cloud-FortiSandbox Cloud 4.4"
+                  "#text": "FortiSandbox Cloud 5.0.6",
+                  "@ProductID": "FortiSandbox Cloud-5.0.6"
+                }
+              },
+              {
+                "@Name": "5.0.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 5.0.5",
+                  "@ProductID": "FortiSandbox Cloud-5.0.5"
+                }
+              },
+              {
+                "@Name": "5.0.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 5.0.4",
+                  "@ProductID": "FortiSandbox Cloud-5.0.4"
+                }
+              },
+              {
+                "@Name": "5.0.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 5.0.3",
+                  "@ProductID": "FortiSandbox Cloud-5.0.3"
+                }
+              },
+              {
+                "@Name": "5.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 5.0.2",
+                  "@ProductID": "FortiSandbox Cloud-5.0.2"
+                }
+              },
+              {
+                "@Name": "5.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 5.0.1",
+                  "@ProductID": "FortiSandbox Cloud-5.0.1"
+                }
+              },
+              {
+                "@Name": "5.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 5.0.0",
+                  "@ProductID": "FortiSandbox Cloud-5.0.0"
+                }
+              },
+              {
+                "@Name": "4.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.10",
+                  "@ProductID": "FortiSandbox Cloud-4.4.10"
+                }
+              },
+              {
+                "@Name": "4.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.9",
+                  "@ProductID": "FortiSandbox Cloud-4.4.9"
+                }
+              },
+              {
+                "@Name": "4.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.8",
+                  "@ProductID": "FortiSandbox Cloud-4.4.8"
+                }
+              },
+              {
+                "@Name": "4.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.7",
+                  "@ProductID": "FortiSandbox Cloud-4.4.7"
+                }
+              },
+              {
+                "@Name": "4.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.6",
+                  "@ProductID": "FortiSandbox Cloud-4.4.6"
+                }
+              },
+              {
+                "@Name": "4.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.5",
+                  "@ProductID": "FortiSandbox Cloud-4.4.5"
+                }
+              },
+              {
+                "@Name": "4.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.4",
+                  "@ProductID": "FortiSandbox Cloud-4.4.4"
+                }
+              },
+              {
+                "@Name": "4.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.3",
+                  "@ProductID": "FortiSandbox Cloud-4.4.3"
+                }
+              },
+              {
+                "@Name": "4.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.2",
+                  "@ProductID": "FortiSandbox Cloud-4.4.2"
+                }
+              },
+              {
+                "@Name": "4.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.1",
+                  "@ProductID": "FortiSandbox Cloud-4.4.1"
+                }
+              },
+              {
+                "@Name": "4.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSandbox Cloud 4.4.0",
+                  "@ProductID": "FortiSandbox Cloud-4.4.0"
                 }
               }
             ]
@@ -92,12 +372,47 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiSandbox-FortiSandbox 5.2",
-            "FortiSandbox-FortiSandbox 5.0",
-            "FortiSandbox-FortiSandbox 4.4",
-            "FortiSandbox Cloud-FortiSandbox Cloud 5.2",
-            "FortiSandbox Cloud-FortiSandbox Cloud 5.0",
-            "FortiSandbox Cloud-FortiSandbox Cloud 4.4"
+            "FortiSandbox-5.2.1",
+            "FortiSandbox-5.2.0",
+            "FortiSandbox-5.0.6",
+            "FortiSandbox-5.0.5",
+            "FortiSandbox-5.0.4",
+            "FortiSandbox-5.0.3",
+            "FortiSandbox-5.0.2",
+            "FortiSandbox-5.0.1",
+            "FortiSandbox-5.0.0",
+            "FortiSandbox-4.4.11",
+            "FortiSandbox-4.4.10",
+            "FortiSandbox-4.4.9",
+            "FortiSandbox-4.4.8",
+            "FortiSandbox-4.4.7",
+            "FortiSandbox-4.4.6",
+            "FortiSandbox-4.4.5",
+            "FortiSandbox-4.4.4",
+            "FortiSandbox-4.4.3",
+            "FortiSandbox-4.4.2",
+            "FortiSandbox-4.4.1",
+            "FortiSandbox-4.4.0",
+            "FortiSandbox Cloud-5.2.1",
+            "FortiSandbox Cloud-5.2.0",
+            "FortiSandbox Cloud-5.0.6",
+            "FortiSandbox Cloud-5.0.5",
+            "FortiSandbox Cloud-5.0.4",
+            "FortiSandbox Cloud-5.0.3",
+            "FortiSandbox Cloud-5.0.2",
+            "FortiSandbox Cloud-5.0.1",
+            "FortiSandbox Cloud-5.0.0",
+            "FortiSandbox Cloud-4.4.10",
+            "FortiSandbox Cloud-4.4.9",
+            "FortiSandbox Cloud-4.4.8",
+            "FortiSandbox Cloud-4.4.7",
+            "FortiSandbox Cloud-4.4.6",
+            "FortiSandbox Cloud-4.4.5",
+            "FortiSandbox Cloud-4.4.4",
+            "FortiSandbox Cloud-4.4.3",
+            "FortiSandbox Cloud-4.4.2",
+            "FortiSandbox Cloud-4.4.1",
+            "FortiSandbox Cloud-4.4.0"
           ]
         }
       },
@@ -114,7 +429,7 @@
     },
     "cvrf:Acknowledgments": {
       "cvrf:Acknowledgment": {
-        "cvrf:Description": "Fortinet is pleased to thankSina Kheirkhah (SinSinology) of watchTowr (watchTowrCyber) for reporting this vulnerability under responsible disclosure."
+        "cvrf:Description": "Fortinet is pleased to thank Sina Kheirkhah (SinSinology) of watchTowr (watchTowrCyber) for reporting this vulnerability under responsible disclosure."
       }
     },
     "cvrf:DocumentNotes": {

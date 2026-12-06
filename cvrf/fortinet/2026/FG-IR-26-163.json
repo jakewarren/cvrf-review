@@ -10,6 +10,650 @@
         "@Type": "Vendor",
         "Branch": [
           {
+            "@Name": "FortiManager",
+            "@Type": "Product Name",
+            "Branch": [
+              {
+                "@Name": "8.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 8.0.0",
+                  "@ProductID": "FortiManager-8.0.0"
+                }
+              },
+              {
+                "@Name": "7.6.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.7",
+                  "@ProductID": "FortiManager-7.6.7"
+                }
+              },
+              {
+                "@Name": "7.6.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.6",
+                  "@ProductID": "FortiManager-7.6.6"
+                }
+              },
+              {
+                "@Name": "7.6.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.5",
+                  "@ProductID": "FortiManager-7.6.5"
+                }
+              },
+              {
+                "@Name": "7.6.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.4",
+                  "@ProductID": "FortiManager-7.6.4"
+                }
+              },
+              {
+                "@Name": "7.6.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.3",
+                  "@ProductID": "FortiManager-7.6.3"
+                }
+              },
+              {
+                "@Name": "7.6.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.2",
+                  "@ProductID": "FortiManager-7.6.2"
+                }
+              },
+              {
+                "@Name": "7.6.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.1",
+                  "@ProductID": "FortiManager-7.6.1"
+                }
+              },
+              {
+                "@Name": "7.6.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.0",
+                  "@ProductID": "FortiManager-7.6.0"
+                }
+              },
+              {
+                "@Name": "7.4.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.14",
+                  "@ProductID": "FortiManager-7.4.14"
+                }
+              },
+              {
+                "@Name": "7.4.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.13",
+                  "@ProductID": "FortiManager-7.4.13"
+                }
+              },
+              {
+                "@Name": "7.4.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.12",
+                  "@ProductID": "FortiManager-7.4.12"
+                }
+              },
+              {
+                "@Name": "7.4.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.11",
+                  "@ProductID": "FortiManager-7.4.11"
+                }
+              },
+              {
+                "@Name": "7.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.10",
+                  "@ProductID": "FortiManager-7.4.10"
+                }
+              },
+              {
+                "@Name": "7.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.9",
+                  "@ProductID": "FortiManager-7.4.9"
+                }
+              },
+              {
+                "@Name": "7.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.8",
+                  "@ProductID": "FortiManager-7.4.8"
+                }
+              },
+              {
+                "@Name": "7.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.7",
+                  "@ProductID": "FortiManager-7.4.7"
+                }
+              },
+              {
+                "@Name": "7.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.6",
+                  "@ProductID": "FortiManager-7.4.6"
+                }
+              },
+              {
+                "@Name": "7.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.5",
+                  "@ProductID": "FortiManager-7.4.5"
+                }
+              },
+              {
+                "@Name": "7.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.4",
+                  "@ProductID": "FortiManager-7.4.4"
+                }
+              },
+              {
+                "@Name": "7.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.3",
+                  "@ProductID": "FortiManager-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.2",
+                  "@ProductID": "FortiManager-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.1",
+                  "@ProductID": "FortiManager-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.4.0",
+                  "@ProductID": "FortiManager-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.14",
+                  "@ProductID": "FortiManager-7.2.14"
+                }
+              },
+              {
+                "@Name": "7.2.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.13",
+                  "@ProductID": "FortiManager-7.2.13"
+                }
+              },
+              {
+                "@Name": "7.2.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.12",
+                  "@ProductID": "FortiManager-7.2.12"
+                }
+              },
+              {
+                "@Name": "7.2.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.11",
+                  "@ProductID": "FortiManager-7.2.11"
+                }
+              },
+              {
+                "@Name": "7.2.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.10",
+                  "@ProductID": "FortiManager-7.2.10"
+                }
+              },
+              {
+                "@Name": "7.2.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.9",
+                  "@ProductID": "FortiManager-7.2.9"
+                }
+              },
+              {
+                "@Name": "7.2.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.8",
+                  "@ProductID": "FortiManager-7.2.8"
+                }
+              },
+              {
+                "@Name": "7.2.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.7",
+                  "@ProductID": "FortiManager-7.2.7"
+                }
+              },
+              {
+                "@Name": "7.2.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.6",
+                  "@ProductID": "FortiManager-7.2.6"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.5",
+                  "@ProductID": "FortiManager-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.4",
+                  "@ProductID": "FortiManager-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.3",
+                  "@ProductID": "FortiManager-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.2",
+                  "@ProductID": "FortiManager-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.1",
+                  "@ProductID": "FortiManager-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.2.0",
+                  "@ProductID": "FortiManager-7.2.0"
+                }
+              }
+            ]
+          },
+          {
+            "@Name": "FortiProxy",
+            "@Type": "Product Name",
+            "Branch": [
+              {
+                "@Name": "7.6.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.6",
+                  "@ProductID": "FortiProxy-7.6.6"
+                }
+              },
+              {
+                "@Name": "7.6.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.5",
+                  "@ProductID": "FortiProxy-7.6.5"
+                }
+              },
+              {
+                "@Name": "7.6.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.4",
+                  "@ProductID": "FortiProxy-7.6.4"
+                }
+              },
+              {
+                "@Name": "7.6.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.3",
+                  "@ProductID": "FortiProxy-7.6.3"
+                }
+              },
+              {
+                "@Name": "7.6.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.2",
+                  "@ProductID": "FortiProxy-7.6.2"
+                }
+              },
+              {
+                "@Name": "7.6.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.1",
+                  "@ProductID": "FortiProxy-7.6.1"
+                }
+              },
+              {
+                "@Name": "7.6.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.0",
+                  "@ProductID": "FortiProxy-7.6.0"
+                }
+              },
+              {
+                "@Name": "7.4.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.14",
+                  "@ProductID": "FortiProxy-7.4.14"
+                }
+              },
+              {
+                "@Name": "7.4.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.13",
+                  "@ProductID": "FortiProxy-7.4.13"
+                }
+              },
+              {
+                "@Name": "7.4.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.12",
+                  "@ProductID": "FortiProxy-7.4.12"
+                }
+              },
+              {
+                "@Name": "7.4.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.11",
+                  "@ProductID": "FortiProxy-7.4.11"
+                }
+              },
+              {
+                "@Name": "7.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.10",
+                  "@ProductID": "FortiProxy-7.4.10"
+                }
+              },
+              {
+                "@Name": "7.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.9",
+                  "@ProductID": "FortiProxy-7.4.9"
+                }
+              },
+              {
+                "@Name": "7.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.8",
+                  "@ProductID": "FortiProxy-7.4.8"
+                }
+              },
+              {
+                "@Name": "7.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.7",
+                  "@ProductID": "FortiProxy-7.4.7"
+                }
+              },
+              {
+                "@Name": "7.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.6",
+                  "@ProductID": "FortiProxy-7.4.6"
+                }
+              },
+              {
+                "@Name": "7.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.5",
+                  "@ProductID": "FortiProxy-7.4.5"
+                }
+              },
+              {
+                "@Name": "7.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.4",
+                  "@ProductID": "FortiProxy-7.4.4"
+                }
+              },
+              {
+                "@Name": "7.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.3",
+                  "@ProductID": "FortiProxy-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.2",
+                  "@ProductID": "FortiProxy-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.1",
+                  "@ProductID": "FortiProxy-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.0",
+                  "@ProductID": "FortiProxy-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.17",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.17",
+                  "@ProductID": "FortiProxy-7.2.17"
+                }
+              },
+              {
+                "@Name": "7.2.16",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.16",
+                  "@ProductID": "FortiProxy-7.2.16"
+                }
+              },
+              {
+                "@Name": "7.2.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.15",
+                  "@ProductID": "FortiProxy-7.2.15"
+                }
+              },
+              {
+                "@Name": "7.2.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.14",
+                  "@ProductID": "FortiProxy-7.2.14"
+                }
+              },
+              {
+                "@Name": "7.2.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.13",
+                  "@ProductID": "FortiProxy-7.2.13"
+                }
+              },
+              {
+                "@Name": "7.2.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.12",
+                  "@ProductID": "FortiProxy-7.2.12"
+                }
+              },
+              {
+                "@Name": "7.2.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.11",
+                  "@ProductID": "FortiProxy-7.2.11"
+                }
+              },
+              {
+                "@Name": "7.2.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.10",
+                  "@ProductID": "FortiProxy-7.2.10"
+                }
+              },
+              {
+                "@Name": "7.2.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.9",
+                  "@ProductID": "FortiProxy-7.2.9"
+                }
+              },
+              {
+                "@Name": "7.2.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.8",
+                  "@ProductID": "FortiProxy-7.2.8"
+                }
+              },
+              {
+                "@Name": "7.2.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.7",
+                  "@ProductID": "FortiProxy-7.2.7"
+                }
+              },
+              {
+                "@Name": "7.2.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.6",
+                  "@ProductID": "FortiProxy-7.2.6"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.5",
+                  "@ProductID": "FortiProxy-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.4",
+                  "@ProductID": "FortiProxy-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.3",
+                  "@ProductID": "FortiProxy-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.2",
+                  "@ProductID": "FortiProxy-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.1",
+                  "@ProductID": "FortiProxy-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.0",
+                  "@ProductID": "FortiProxy-7.2.0"
+                }
+              }
+            ]
+          },
+          {
             "@Name": "FortiPAM",
             "@Type": "Product Name",
             "Branch": [
@@ -96,46 +740,18 @@
             ]
           },
           {
-            "@Name": "FortiProxy",
+            "@Name": "FortiSwitchManager",
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiProxy 7.6",
+                "@Name": "FortiSwitchManager 7.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiProxy FortiProxy 7.6",
-                  "@ProductID": "FortiProxy-FortiProxy 7.6"
-                }
-              },
-              {
-                "@Name": "FortiProxy 7.4",
-                "@Type": "Product Version",
-                "FullProductName": {
-                  "#text": "FortiProxy FortiProxy 7.4",
-                  "@ProductID": "FortiProxy-FortiProxy 7.4"
-                }
-              },
-              {
-                "@Name": "FortiProxy 7.2",
-                "@Type": "Product Version",
-                "FullProductName": {
-                  "#text": "FortiProxy FortiProxy 7.2",
-                  "@ProductID": "FortiProxy-FortiProxy 7.2"
+                  "#text": "FortiSwitchManager FortiSwitchManager 7.2",
+                  "@ProductID": "FortiSwitchManager-FortiSwitchManager 7.2"
                 }
               }
             ]
-          },
-          {
-            "@Name": "FortiSwitchManager",
-            "@Type": "Product Name",
-            "Branch": {
-              "@Name": "FortiSwitchManager 7.2",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSwitchManager FortiSwitchManager 7.2",
-                "@ProductID": "FortiSwitchManager-FortiSwitchManager 7.2"
-              }
-            }
           }
         ]
       }
@@ -145,13 +761,101 @@
       "CVSSScoreSets": {
         "ScoreSetV3": {
           "BaseScoreV3": "5.8",
+          "TemporalScoreV3": "5.5",
           "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L/E:F/RL:O/RC:C"
+        }
+      },
+      "Notes": {
+        "Note": {
+          "#text": "Yes",
+          "@Ordinal": "1",
+          "@Title": "Virtual Patch",
+          "@Type": "General"
         }
       },
       "ProductStatuses": {
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
+            "FortiManager-8.0.0",
+            "FortiManager-7.6.7",
+            "FortiManager-7.6.6",
+            "FortiManager-7.6.5",
+            "FortiManager-7.6.4",
+            "FortiManager-7.6.3",
+            "FortiManager-7.6.2",
+            "FortiManager-7.6.1",
+            "FortiManager-7.6.0",
+            "FortiManager-7.4.14",
+            "FortiManager-7.4.13",
+            "FortiManager-7.4.12",
+            "FortiManager-7.4.11",
+            "FortiManager-7.4.10",
+            "FortiManager-7.4.9",
+            "FortiManager-7.4.8",
+            "FortiManager-7.4.7",
+            "FortiManager-7.4.6",
+            "FortiManager-7.4.5",
+            "FortiManager-7.4.4",
+            "FortiManager-7.4.3",
+            "FortiManager-7.4.2",
+            "FortiManager-7.4.1",
+            "FortiManager-7.4.0",
+            "FortiManager-7.2.14",
+            "FortiManager-7.2.13",
+            "FortiManager-7.2.12",
+            "FortiManager-7.2.11",
+            "FortiManager-7.2.10",
+            "FortiManager-7.2.9",
+            "FortiManager-7.2.8",
+            "FortiManager-7.2.7",
+            "FortiManager-7.2.6",
+            "FortiManager-7.2.5",
+            "FortiManager-7.2.4",
+            "FortiManager-7.2.3",
+            "FortiManager-7.2.2",
+            "FortiManager-7.2.1",
+            "FortiManager-7.2.0",
+            "FortiProxy-7.6.6",
+            "FortiProxy-7.6.5",
+            "FortiProxy-7.6.4",
+            "FortiProxy-7.6.3",
+            "FortiProxy-7.6.2",
+            "FortiProxy-7.6.1",
+            "FortiProxy-7.6.0",
+            "FortiProxy-7.4.14",
+            "FortiProxy-7.4.13",
+            "FortiProxy-7.4.12",
+            "FortiProxy-7.4.11",
+            "FortiProxy-7.4.10",
+            "FortiProxy-7.4.9",
+            "FortiProxy-7.4.8",
+            "FortiProxy-7.4.7",
+            "FortiProxy-7.4.6",
+            "FortiProxy-7.4.5",
+            "FortiProxy-7.4.4",
+            "FortiProxy-7.4.3",
+            "FortiProxy-7.4.2",
+            "FortiProxy-7.4.1",
+            "FortiProxy-7.4.0",
+            "FortiProxy-7.2.17",
+            "FortiProxy-7.2.16",
+            "FortiProxy-7.2.15",
+            "FortiProxy-7.2.14",
+            "FortiProxy-7.2.13",
+            "FortiProxy-7.2.12",
+            "FortiProxy-7.2.11",
+            "FortiProxy-7.2.10",
+            "FortiProxy-7.2.9",
+            "FortiProxy-7.2.8",
+            "FortiProxy-7.2.7",
+            "FortiProxy-7.2.6",
+            "FortiProxy-7.2.5",
+            "FortiProxy-7.2.4",
+            "FortiProxy-7.2.3",
+            "FortiProxy-7.2.2",
+            "FortiProxy-7.2.1",
+            "FortiProxy-7.2.0",
             "FortiPAM-FortiPAM 1.9",
             "FortiPAM-FortiPAM 1.8",
             "FortiPAM-FortiPAM 1.7",
@@ -162,9 +866,6 @@
             "FortiPAM-FortiPAM 1.2",
             "FortiPAM-FortiPAM 1.1",
             "FortiPAM-FortiPAM 1.0",
-            "FortiProxy-FortiProxy 7.6",
-            "FortiProxy-FortiProxy 7.4",
-            "FortiProxy-FortiProxy 7.2",
             "FortiSwitchManager-FortiSwitchManager 7.2"
           ]
         }
@@ -232,20 +933,27 @@
     },
     "cvrf:DocumentTitle": "HTTP/2 Bomb CVE-2026-49975",
     "cvrf:DocumentTracking": {
-      "cvrf:CurrentReleaseDate": "2026-08-12T00:00:00",
+      "cvrf:CurrentReleaseDate": "2026-08-19T00:00:00",
       "cvrf:Identification": {
         "cvrf:ID": "FG-IR-26-163"
       },
       "cvrf:InitialReleaseDate": "2026-08-12T00:00:00",
       "cvrf:RevisionHistory": {
-        "cvrf:Revision": {
-          "cvrf:Date": "2026-08-12T00:00:00",
-          "cvrf:Description": "Current version",
-          "cvrf:Number": "1"
-        }
+        "cvrf:Revision": [
+          {
+            "cvrf:Date": "2026-08-12T00:00:00",
+            "cvrf:Description": "Initial publication",
+            "cvrf:Number": "1"
+          },
+          {
+            "cvrf:Date": "2026-08-19T00:00:00",
+            "cvrf:Description": "Added IPS package info",
+            "cvrf:Number": "2"
+          }
+        ]
       },
       "cvrf:Status": "Final",
-      "cvrf:Version": "1"
+      "cvrf:Version": "2"
     },
     "cvrf:DocumentType": "Fortinet PSIRT Advisories"
   }

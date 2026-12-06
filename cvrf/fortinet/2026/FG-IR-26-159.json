@@ -8,91 +8,94 @@
       "Branch": {
         "@Name": "Fortinet",
         "@Type": "Vendor",
-        "Branch": {
-          "@Name": "FortiSIEM",
-          "@Type": "Product Name",
-          "Branch": [
-            {
-              "@Name": "FortiSIEM 7.5",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 7.5",
-                "@ProductID": "FortiSIEM-FortiSIEM 7.5"
+        "Branch": [
+          {
+            "@Name": "FortiSIEM",
+            "@Type": "Product Name",
+            "Branch": [
+              {
+                "@Name": "7.5.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM 7.5.0",
+                  "@ProductID": "FortiSIEM-7.5.0"
+                }
+              },
+              {
+                "@Name": "FortiSIEM 7.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM FortiSIEM 7.4",
+                  "@ProductID": "FortiSIEM-FortiSIEM 7.4"
+                }
+              },
+              {
+                "@Name": "FortiSIEM 7.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM FortiSIEM 7.3",
+                  "@ProductID": "FortiSIEM-FortiSIEM 7.3"
+                }
+              },
+              {
+                "@Name": "FortiSIEM 7.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM FortiSIEM 7.2",
+                  "@ProductID": "FortiSIEM-FortiSIEM 7.2"
+                }
+              },
+              {
+                "@Name": "FortiSIEM 7.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM FortiSIEM 7.1",
+                  "@ProductID": "FortiSIEM-FortiSIEM 7.1"
+                }
+              },
+              {
+                "@Name": "FortiSIEM 7.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM FortiSIEM 7.0",
+                  "@ProductID": "FortiSIEM-FortiSIEM 7.0"
+                }
+              },
+              {
+                "@Name": "FortiSIEM 6.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM FortiSIEM 6.7",
+                  "@ProductID": "FortiSIEM-FortiSIEM 6.7"
+                }
+              },
+              {
+                "@Name": "FortiSIEM 6.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM FortiSIEM 6.6",
+                  "@ProductID": "FortiSIEM-FortiSIEM 6.6"
+                }
+              },
+              {
+                "@Name": "FortiSIEM 6.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiSIEM FortiSIEM 6.5",
+                  "@ProductID": "FortiSIEM-FortiSIEM 6.5"
+                }
               }
-            },
-            {
-              "@Name": "FortiSIEM 7.4",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 7.4",
-                "@ProductID": "FortiSIEM-FortiSIEM 7.4"
-              }
-            },
-            {
-              "@Name": "FortiSIEM 7.3",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 7.3",
-                "@ProductID": "FortiSIEM-FortiSIEM 7.3"
-              }
-            },
-            {
-              "@Name": "FortiSIEM 7.2",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 7.2",
-                "@ProductID": "FortiSIEM-FortiSIEM 7.2"
-              }
-            },
-            {
-              "@Name": "FortiSIEM 7.1",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 7.1",
-                "@ProductID": "FortiSIEM-FortiSIEM 7.1"
-              }
-            },
-            {
-              "@Name": "FortiSIEM 7.0",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 7.0",
-                "@ProductID": "FortiSIEM-FortiSIEM 7.0"
-              }
-            },
-            {
-              "@Name": "FortiSIEM 6.7",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 6.7",
-                "@ProductID": "FortiSIEM-FortiSIEM 6.7"
-              }
-            },
-            {
-              "@Name": "FortiSIEM 6.6",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 6.6",
-                "@ProductID": "FortiSIEM-FortiSIEM 6.6"
-              }
-            },
-            {
-              "@Name": "FortiSIEM 6.5",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEM FortiSIEM 6.5",
-                "@ProductID": "FortiSIEM-FortiSIEM 6.5"
-              }
-            }
-          ]
-        }
+            ]
+          }
+        ]
       }
     },
     "Vulnerability": {
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "3.4",
+          "BaseScoreV3": "3.8",
+          "TemporalScoreV3": "3.4",
           "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C"
         }
       },
@@ -100,7 +103,7 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiSIEM-FortiSIEM 7.5",
+            "FortiSIEM-7.5.0",
             "FortiSIEM-FortiSIEM 7.4",
             "FortiSIEM-FortiSIEM 7.3",
             "FortiSIEM-FortiSIEM 7.2",
@@ -170,7 +173,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-08-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

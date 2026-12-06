@@ -14,51 +14,579 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiOS 8.0",
+                "@Name": "7.6.6",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiOS FortiOS 8.0",
-                  "@ProductID": "FortiOS-FortiOS 8.0"
+                  "#text": "FortiOS 7.6.6",
+                  "@ProductID": "FortiOS-7.6.6"
                 }
               },
               {
-                "@Name": "FortiOS 7.6",
+                "@Name": "7.6.5",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiOS FortiOS 7.6",
-                  "@ProductID": "FortiOS-FortiOS 7.6"
+                  "#text": "FortiOS 7.6.5",
+                  "@ProductID": "FortiOS-7.6.5"
                 }
               },
               {
-                "@Name": "FortiOS 7.4",
+                "@Name": "7.6.4",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiOS FortiOS 7.4",
-                  "@ProductID": "FortiOS-FortiOS 7.4"
+                  "#text": "FortiOS 7.6.4",
+                  "@ProductID": "FortiOS-7.6.4"
                 }
               },
               {
-                "@Name": "FortiOS 7.2",
+                "@Name": "7.6.3",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiOS FortiOS 7.2",
-                  "@ProductID": "FortiOS-FortiOS 7.2"
+                  "#text": "FortiOS 7.6.3",
+                  "@ProductID": "FortiOS-7.6.3"
                 }
               },
               {
-                "@Name": "FortiOS 7.0",
+                "@Name": "7.6.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiOS FortiOS 7.0",
-                  "@ProductID": "FortiOS-FortiOS 7.0"
+                  "#text": "FortiOS 7.6.2",
+                  "@ProductID": "FortiOS-7.6.2"
                 }
               },
               {
-                "@Name": "FortiOS 6.4",
+                "@Name": "7.6.1",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiOS FortiOS 6.4",
-                  "@ProductID": "FortiOS-FortiOS 6.4"
+                  "#text": "FortiOS 7.6.1",
+                  "@ProductID": "FortiOS-7.6.1"
+                }
+              },
+              {
+                "@Name": "7.6.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.6.0",
+                  "@ProductID": "FortiOS-7.6.0"
+                }
+              },
+              {
+                "@Name": "7.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.9",
+                  "@ProductID": "FortiOS-7.4.9"
+                }
+              },
+              {
+                "@Name": "7.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.8",
+                  "@ProductID": "FortiOS-7.4.8"
+                }
+              },
+              {
+                "@Name": "7.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.7",
+                  "@ProductID": "FortiOS-7.4.7"
+                }
+              },
+              {
+                "@Name": "7.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.6",
+                  "@ProductID": "FortiOS-7.4.6"
+                }
+              },
+              {
+                "@Name": "7.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.5",
+                  "@ProductID": "FortiOS-7.4.5"
+                }
+              },
+              {
+                "@Name": "7.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.4",
+                  "@ProductID": "FortiOS-7.4.4"
+                }
+              },
+              {
+                "@Name": "7.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.3",
+                  "@ProductID": "FortiOS-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.2",
+                  "@ProductID": "FortiOS-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.1",
+                  "@ProductID": "FortiOS-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.4.0",
+                  "@ProductID": "FortiOS-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.15",
+                  "@ProductID": "FortiOS-7.2.15"
+                }
+              },
+              {
+                "@Name": "7.2.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.14",
+                  "@ProductID": "FortiOS-7.2.14"
+                }
+              },
+              {
+                "@Name": "7.2.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.13",
+                  "@ProductID": "FortiOS-7.2.13"
+                }
+              },
+              {
+                "@Name": "7.2.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.12",
+                  "@ProductID": "FortiOS-7.2.12"
+                }
+              },
+              {
+                "@Name": "7.2.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.11",
+                  "@ProductID": "FortiOS-7.2.11"
+                }
+              },
+              {
+                "@Name": "7.2.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.10",
+                  "@ProductID": "FortiOS-7.2.10"
+                }
+              },
+              {
+                "@Name": "7.2.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.9",
+                  "@ProductID": "FortiOS-7.2.9"
+                }
+              },
+              {
+                "@Name": "7.2.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.8",
+                  "@ProductID": "FortiOS-7.2.8"
+                }
+              },
+              {
+                "@Name": "7.2.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.7",
+                  "@ProductID": "FortiOS-7.2.7"
+                }
+              },
+              {
+                "@Name": "7.2.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.6",
+                  "@ProductID": "FortiOS-7.2.6"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.5",
+                  "@ProductID": "FortiOS-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.4",
+                  "@ProductID": "FortiOS-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.3",
+                  "@ProductID": "FortiOS-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.2",
+                  "@ProductID": "FortiOS-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.1",
+                  "@ProductID": "FortiOS-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.2.0",
+                  "@ProductID": "FortiOS-7.2.0"
+                }
+              },
+              {
+                "@Name": "7.0.20",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.20",
+                  "@ProductID": "FortiOS-7.0.20"
+                }
+              },
+              {
+                "@Name": "7.0.19",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.19",
+                  "@ProductID": "FortiOS-7.0.19"
+                }
+              },
+              {
+                "@Name": "7.0.18",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.18",
+                  "@ProductID": "FortiOS-7.0.18"
+                }
+              },
+              {
+                "@Name": "7.0.17",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.17",
+                  "@ProductID": "FortiOS-7.0.17"
+                }
+              },
+              {
+                "@Name": "7.0.16",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.16",
+                  "@ProductID": "FortiOS-7.0.16"
+                }
+              },
+              {
+                "@Name": "7.0.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.15",
+                  "@ProductID": "FortiOS-7.0.15"
+                }
+              },
+              {
+                "@Name": "7.0.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.14",
+                  "@ProductID": "FortiOS-7.0.14"
+                }
+              },
+              {
+                "@Name": "7.0.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.13",
+                  "@ProductID": "FortiOS-7.0.13"
+                }
+              },
+              {
+                "@Name": "7.0.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.12",
+                  "@ProductID": "FortiOS-7.0.12"
+                }
+              },
+              {
+                "@Name": "7.0.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.11",
+                  "@ProductID": "FortiOS-7.0.11"
+                }
+              },
+              {
+                "@Name": "7.0.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.10",
+                  "@ProductID": "FortiOS-7.0.10"
+                }
+              },
+              {
+                "@Name": "7.0.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.9",
+                  "@ProductID": "FortiOS-7.0.9"
+                }
+              },
+              {
+                "@Name": "7.0.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.8",
+                  "@ProductID": "FortiOS-7.0.8"
+                }
+              },
+              {
+                "@Name": "7.0.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.7",
+                  "@ProductID": "FortiOS-7.0.7"
+                }
+              },
+              {
+                "@Name": "7.0.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.6",
+                  "@ProductID": "FortiOS-7.0.6"
+                }
+              },
+              {
+                "@Name": "7.0.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.5",
+                  "@ProductID": "FortiOS-7.0.5"
+                }
+              },
+              {
+                "@Name": "7.0.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.4",
+                  "@ProductID": "FortiOS-7.0.4"
+                }
+              },
+              {
+                "@Name": "7.0.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.3",
+                  "@ProductID": "FortiOS-7.0.3"
+                }
+              },
+              {
+                "@Name": "7.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.2",
+                  "@ProductID": "FortiOS-7.0.2"
+                }
+              },
+              {
+                "@Name": "7.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.1",
+                  "@ProductID": "FortiOS-7.0.1"
+                }
+              },
+              {
+                "@Name": "7.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 7.0.0",
+                  "@ProductID": "FortiOS-7.0.0"
+                }
+              },
+              {
+                "@Name": "6.4.17",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.17",
+                  "@ProductID": "FortiOS-6.4.17"
+                }
+              },
+              {
+                "@Name": "6.4.16",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.16",
+                  "@ProductID": "FortiOS-6.4.16"
+                }
+              },
+              {
+                "@Name": "6.4.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.15",
+                  "@ProductID": "FortiOS-6.4.15"
+                }
+              },
+              {
+                "@Name": "6.4.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.14",
+                  "@ProductID": "FortiOS-6.4.14"
+                }
+              },
+              {
+                "@Name": "6.4.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.13",
+                  "@ProductID": "FortiOS-6.4.13"
+                }
+              },
+              {
+                "@Name": "6.4.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.12",
+                  "@ProductID": "FortiOS-6.4.12"
+                }
+              },
+              {
+                "@Name": "6.4.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.11",
+                  "@ProductID": "FortiOS-6.4.11"
+                }
+              },
+              {
+                "@Name": "6.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.10",
+                  "@ProductID": "FortiOS-6.4.10"
+                }
+              },
+              {
+                "@Name": "6.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.9",
+                  "@ProductID": "FortiOS-6.4.9"
+                }
+              },
+              {
+                "@Name": "6.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.8",
+                  "@ProductID": "FortiOS-6.4.8"
+                }
+              },
+              {
+                "@Name": "6.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.7",
+                  "@ProductID": "FortiOS-6.4.7"
+                }
+              },
+              {
+                "@Name": "6.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.6",
+                  "@ProductID": "FortiOS-6.4.6"
+                }
+              },
+              {
+                "@Name": "6.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.5",
+                  "@ProductID": "FortiOS-6.4.5"
+                }
+              },
+              {
+                "@Name": "6.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.4",
+                  "@ProductID": "FortiOS-6.4.4"
+                }
+              },
+              {
+                "@Name": "6.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.3",
+                  "@ProductID": "FortiOS-6.4.3"
+                }
+              },
+              {
+                "@Name": "6.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.2",
+                  "@ProductID": "FortiOS-6.4.2"
+                }
+              },
+              {
+                "@Name": "6.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.1",
+                  "@ProductID": "FortiOS-6.4.1"
+                }
+              },
+              {
+                "@Name": "6.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiOS 6.4.0",
+                  "@ProductID": "FortiOS-6.4.0"
                 }
               }
             ]
@@ -68,75 +596,243 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiPAM 1.8",
+                "@Name": "1.8.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.8",
-                  "@ProductID": "FortiPAM-FortiPAM 1.8"
+                  "#text": "FortiPAM 1.8.0",
+                  "@ProductID": "FortiPAM-1.8.0"
                 }
               },
               {
-                "@Name": "FortiPAM 1.7",
+                "@Name": "1.7.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.7",
-                  "@ProductID": "FortiPAM-FortiPAM 1.7"
+                  "#text": "FortiPAM 1.7.2",
+                  "@ProductID": "FortiPAM-1.7.2"
                 }
               },
               {
-                "@Name": "FortiPAM 1.6",
+                "@Name": "1.7.1",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.6",
-                  "@ProductID": "FortiPAM-FortiPAM 1.6"
+                  "#text": "FortiPAM 1.7.1",
+                  "@ProductID": "FortiPAM-1.7.1"
                 }
               },
               {
-                "@Name": "FortiPAM 1.5",
+                "@Name": "1.7.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.5",
-                  "@ProductID": "FortiPAM-FortiPAM 1.5"
+                  "#text": "FortiPAM 1.7.0",
+                  "@ProductID": "FortiPAM-1.7.0"
                 }
               },
               {
-                "@Name": "FortiPAM 1.4",
+                "@Name": "1.6.3",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.4",
-                  "@ProductID": "FortiPAM-FortiPAM 1.4"
+                  "#text": "FortiPAM 1.6.3",
+                  "@ProductID": "FortiPAM-1.6.3"
                 }
               },
               {
-                "@Name": "FortiPAM 1.3",
+                "@Name": "1.6.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.3",
-                  "@ProductID": "FortiPAM-FortiPAM 1.3"
+                  "#text": "FortiPAM 1.6.2",
+                  "@ProductID": "FortiPAM-1.6.2"
                 }
               },
               {
-                "@Name": "FortiPAM 1.2",
+                "@Name": "1.6.1",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.2",
-                  "@ProductID": "FortiPAM-FortiPAM 1.2"
+                  "#text": "FortiPAM 1.6.1",
+                  "@ProductID": "FortiPAM-1.6.1"
                 }
               },
               {
-                "@Name": "FortiPAM 1.1",
+                "@Name": "1.6.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.1",
-                  "@ProductID": "FortiPAM-FortiPAM 1.1"
+                  "#text": "FortiPAM 1.6.0",
+                  "@ProductID": "FortiPAM-1.6.0"
                 }
               },
               {
-                "@Name": "FortiPAM 1.0",
+                "@Name": "1.5.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiPAM FortiPAM 1.0",
-                  "@ProductID": "FortiPAM-FortiPAM 1.0"
+                  "#text": "FortiPAM 1.5.2",
+                  "@ProductID": "FortiPAM-1.5.2"
+                }
+              },
+              {
+                "@Name": "1.5.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.5.1",
+                  "@ProductID": "FortiPAM-1.5.1"
+                }
+              },
+              {
+                "@Name": "1.5.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.5.0",
+                  "@ProductID": "FortiPAM-1.5.0"
+                }
+              },
+              {
+                "@Name": "1.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.4.4",
+                  "@ProductID": "FortiPAM-1.4.4"
+                }
+              },
+              {
+                "@Name": "1.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.4.3",
+                  "@ProductID": "FortiPAM-1.4.3"
+                }
+              },
+              {
+                "@Name": "1.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.4.2",
+                  "@ProductID": "FortiPAM-1.4.2"
+                }
+              },
+              {
+                "@Name": "1.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.4.1",
+                  "@ProductID": "FortiPAM-1.4.1"
+                }
+              },
+              {
+                "@Name": "1.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.4.0",
+                  "@ProductID": "FortiPAM-1.4.0"
+                }
+              },
+              {
+                "@Name": "1.3.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.3.2",
+                  "@ProductID": "FortiPAM-1.3.2"
+                }
+              },
+              {
+                "@Name": "1.3.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.3.1",
+                  "@ProductID": "FortiPAM-1.3.1"
+                }
+              },
+              {
+                "@Name": "1.3.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.3.0",
+                  "@ProductID": "FortiPAM-1.3.0"
+                }
+              },
+              {
+                "@Name": "1.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.2.1",
+                  "@ProductID": "FortiPAM-1.2.1"
+                }
+              },
+              {
+                "@Name": "1.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.2.0",
+                  "@ProductID": "FortiPAM-1.2.0"
+                }
+              },
+              {
+                "@Name": "1.1.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.1.3",
+                  "@ProductID": "FortiPAM-1.1.3"
+                }
+              },
+              {
+                "@Name": "1.1.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.1.2",
+                  "@ProductID": "FortiPAM-1.1.2"
+                }
+              },
+              {
+                "@Name": "1.1.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.1.1",
+                  "@ProductID": "FortiPAM-1.1.1"
+                }
+              },
+              {
+                "@Name": "1.1.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.1.0",
+                  "@ProductID": "FortiPAM-1.1.0"
+                }
+              },
+              {
+                "@Name": "1.0.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.0.4",
+                  "@ProductID": "FortiPAM-1.0.4"
+                }
+              },
+              {
+                "@Name": "1.0.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.0.3",
+                  "@ProductID": "FortiPAM-1.0.3"
+                }
+              },
+              {
+                "@Name": "1.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.0.2",
+                  "@ProductID": "FortiPAM-1.0.2"
+                }
+              },
+              {
+                "@Name": "1.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.0.1",
+                  "@ProductID": "FortiPAM-1.0.1"
+                }
+              },
+              {
+                "@Name": "1.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiPAM 1.0.0",
+                  "@ProductID": "FortiPAM-1.0.0"
                 }
               }
             ]
@@ -146,35 +842,499 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiProxy 7.6",
+                "@Name": "7.6.5",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiProxy FortiProxy 7.6",
-                  "@ProductID": "FortiProxy-FortiProxy 7.6"
+                  "#text": "FortiProxy 7.6.5",
+                  "@ProductID": "FortiProxy-7.6.5"
                 }
               },
               {
-                "@Name": "FortiProxy 7.4",
+                "@Name": "7.6.4",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiProxy FortiProxy 7.4",
-                  "@ProductID": "FortiProxy-FortiProxy 7.4"
+                  "#text": "FortiProxy 7.6.4",
+                  "@ProductID": "FortiProxy-7.6.4"
                 }
               },
               {
-                "@Name": "FortiProxy 7.2",
+                "@Name": "7.6.3",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiProxy FortiProxy 7.2",
-                  "@ProductID": "FortiProxy-FortiProxy 7.2"
+                  "#text": "FortiProxy 7.6.3",
+                  "@ProductID": "FortiProxy-7.6.3"
                 }
               },
               {
-                "@Name": "FortiProxy 7.0",
+                "@Name": "7.6.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiProxy FortiProxy 7.0",
-                  "@ProductID": "FortiProxy-FortiProxy 7.0"
+                  "#text": "FortiProxy 7.6.2",
+                  "@ProductID": "FortiProxy-7.6.2"
+                }
+              },
+              {
+                "@Name": "7.6.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.1",
+                  "@ProductID": "FortiProxy-7.6.1"
+                }
+              },
+              {
+                "@Name": "7.6.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.6.0",
+                  "@ProductID": "FortiProxy-7.6.0"
+                }
+              },
+              {
+                "@Name": "7.4.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.13",
+                  "@ProductID": "FortiProxy-7.4.13"
+                }
+              },
+              {
+                "@Name": "7.4.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.12",
+                  "@ProductID": "FortiProxy-7.4.12"
+                }
+              },
+              {
+                "@Name": "7.4.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.11",
+                  "@ProductID": "FortiProxy-7.4.11"
+                }
+              },
+              {
+                "@Name": "7.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.10",
+                  "@ProductID": "FortiProxy-7.4.10"
+                }
+              },
+              {
+                "@Name": "7.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.9",
+                  "@ProductID": "FortiProxy-7.4.9"
+                }
+              },
+              {
+                "@Name": "7.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.8",
+                  "@ProductID": "FortiProxy-7.4.8"
+                }
+              },
+              {
+                "@Name": "7.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.7",
+                  "@ProductID": "FortiProxy-7.4.7"
+                }
+              },
+              {
+                "@Name": "7.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.6",
+                  "@ProductID": "FortiProxy-7.4.6"
+                }
+              },
+              {
+                "@Name": "7.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.5",
+                  "@ProductID": "FortiProxy-7.4.5"
+                }
+              },
+              {
+                "@Name": "7.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.4",
+                  "@ProductID": "FortiProxy-7.4.4"
+                }
+              },
+              {
+                "@Name": "7.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.3",
+                  "@ProductID": "FortiProxy-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.2",
+                  "@ProductID": "FortiProxy-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.1",
+                  "@ProductID": "FortiProxy-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.4.0",
+                  "@ProductID": "FortiProxy-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.17",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.17",
+                  "@ProductID": "FortiProxy-7.2.17"
+                }
+              },
+              {
+                "@Name": "7.2.16",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.16",
+                  "@ProductID": "FortiProxy-7.2.16"
+                }
+              },
+              {
+                "@Name": "7.2.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.15",
+                  "@ProductID": "FortiProxy-7.2.15"
+                }
+              },
+              {
+                "@Name": "7.2.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.14",
+                  "@ProductID": "FortiProxy-7.2.14"
+                }
+              },
+              {
+                "@Name": "7.2.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.13",
+                  "@ProductID": "FortiProxy-7.2.13"
+                }
+              },
+              {
+                "@Name": "7.2.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.12",
+                  "@ProductID": "FortiProxy-7.2.12"
+                }
+              },
+              {
+                "@Name": "7.2.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.11",
+                  "@ProductID": "FortiProxy-7.2.11"
+                }
+              },
+              {
+                "@Name": "7.2.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.10",
+                  "@ProductID": "FortiProxy-7.2.10"
+                }
+              },
+              {
+                "@Name": "7.2.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.9",
+                  "@ProductID": "FortiProxy-7.2.9"
+                }
+              },
+              {
+                "@Name": "7.2.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.8",
+                  "@ProductID": "FortiProxy-7.2.8"
+                }
+              },
+              {
+                "@Name": "7.2.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.7",
+                  "@ProductID": "FortiProxy-7.2.7"
+                }
+              },
+              {
+                "@Name": "7.2.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.6",
+                  "@ProductID": "FortiProxy-7.2.6"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.5",
+                  "@ProductID": "FortiProxy-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.4",
+                  "@ProductID": "FortiProxy-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.3",
+                  "@ProductID": "FortiProxy-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.2",
+                  "@ProductID": "FortiProxy-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.1",
+                  "@ProductID": "FortiProxy-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.2.0",
+                  "@ProductID": "FortiProxy-7.2.0"
+                }
+              },
+              {
+                "@Name": "7.0.23",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.23",
+                  "@ProductID": "FortiProxy-7.0.23"
+                }
+              },
+              {
+                "@Name": "7.0.22",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.22",
+                  "@ProductID": "FortiProxy-7.0.22"
+                }
+              },
+              {
+                "@Name": "7.0.21",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.21",
+                  "@ProductID": "FortiProxy-7.0.21"
+                }
+              },
+              {
+                "@Name": "7.0.20",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.20",
+                  "@ProductID": "FortiProxy-7.0.20"
+                }
+              },
+              {
+                "@Name": "7.0.19",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.19",
+                  "@ProductID": "FortiProxy-7.0.19"
+                }
+              },
+              {
+                "@Name": "7.0.18",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.18",
+                  "@ProductID": "FortiProxy-7.0.18"
+                }
+              },
+              {
+                "@Name": "7.0.17",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.17",
+                  "@ProductID": "FortiProxy-7.0.17"
+                }
+              },
+              {
+                "@Name": "7.0.16",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.16",
+                  "@ProductID": "FortiProxy-7.0.16"
+                }
+              },
+              {
+                "@Name": "7.0.15",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.15",
+                  "@ProductID": "FortiProxy-7.0.15"
+                }
+              },
+              {
+                "@Name": "7.0.14",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.14",
+                  "@ProductID": "FortiProxy-7.0.14"
+                }
+              },
+              {
+                "@Name": "7.0.13",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.13",
+                  "@ProductID": "FortiProxy-7.0.13"
+                }
+              },
+              {
+                "@Name": "7.0.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.12",
+                  "@ProductID": "FortiProxy-7.0.12"
+                }
+              },
+              {
+                "@Name": "7.0.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.11",
+                  "@ProductID": "FortiProxy-7.0.11"
+                }
+              },
+              {
+                "@Name": "7.0.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.10",
+                  "@ProductID": "FortiProxy-7.0.10"
+                }
+              },
+              {
+                "@Name": "7.0.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.9",
+                  "@ProductID": "FortiProxy-7.0.9"
+                }
+              },
+              {
+                "@Name": "7.0.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.8",
+                  "@ProductID": "FortiProxy-7.0.8"
+                }
+              },
+              {
+                "@Name": "7.0.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.7",
+                  "@ProductID": "FortiProxy-7.0.7"
+                }
+              },
+              {
+                "@Name": "7.0.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.6",
+                  "@ProductID": "FortiProxy-7.0.6"
+                }
+              },
+              {
+                "@Name": "7.0.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.5",
+                  "@ProductID": "FortiProxy-7.0.5"
+                }
+              },
+              {
+                "@Name": "7.0.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.4",
+                  "@ProductID": "FortiProxy-7.0.4"
+                }
+              },
+              {
+                "@Name": "7.0.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.3",
+                  "@ProductID": "FortiProxy-7.0.3"
+                }
+              },
+              {
+                "@Name": "7.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.2",
+                  "@ProductID": "FortiProxy-7.0.2"
+                }
+              },
+              {
+                "@Name": "7.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.1",
+                  "@ProductID": "FortiProxy-7.0.1"
+                }
+              },
+              {
+                "@Name": "7.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiProxy 7.0.0",
+                  "@ProductID": "FortiProxy-7.0.0"
                 }
               }
             ]
@@ -187,32 +1347,186 @@
       "CVSSScoreSets": {
         "ScoreSetV3": {
           "BaseScoreV3": "5.0",
+          "TemporalScoreV3": "5.0",
           "VectorV3": "CVSS:3.1/AV:P/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H/E:P/RL:O/RC:C"
+        }
+      },
+      "Notes": {
+        "Note": {
+          "#text": "Yes",
+          "@Ordinal": "1",
+          "@Title": "Virtual Patch",
+          "@Type": "General"
         }
       },
       "ProductStatuses": {
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiOS-FortiOS 8.0",
-            "FortiOS-FortiOS 7.6",
-            "FortiOS-FortiOS 7.4",
-            "FortiOS-FortiOS 7.2",
-            "FortiOS-FortiOS 7.0",
-            "FortiOS-FortiOS 6.4",
-            "FortiPAM-FortiPAM 1.8",
-            "FortiPAM-FortiPAM 1.7",
-            "FortiPAM-FortiPAM 1.6",
-            "FortiPAM-FortiPAM 1.5",
-            "FortiPAM-FortiPAM 1.4",
-            "FortiPAM-FortiPAM 1.3",
-            "FortiPAM-FortiPAM 1.2",
-            "FortiPAM-FortiPAM 1.1",
-            "FortiPAM-FortiPAM 1.0",
-            "FortiProxy-FortiProxy 7.6",
-            "FortiProxy-FortiProxy 7.4",
-            "FortiProxy-FortiProxy 7.2",
-            "FortiProxy-FortiProxy 7.0"
+            "FortiOS-7.6.6",
+            "FortiOS-7.6.5",
+            "FortiOS-7.6.4",
+            "FortiOS-7.6.3",
+            "FortiOS-7.6.2",
+            "FortiOS-7.6.1",
+            "FortiOS-7.6.0",
+            "FortiOS-7.4.9",
+            "FortiOS-7.4.8",
+            "FortiOS-7.4.7",
+            "FortiOS-7.4.6",
+            "FortiOS-7.4.5",
+            "FortiOS-7.4.4",
+            "FortiOS-7.4.3",
+            "FortiOS-7.4.2",
+            "FortiOS-7.4.1",
+            "FortiOS-7.4.0",
+            "FortiOS-7.2.15",
+            "FortiOS-7.2.14",
+            "FortiOS-7.2.13",
+            "FortiOS-7.2.12",
+            "FortiOS-7.2.11",
+            "FortiOS-7.2.10",
+            "FortiOS-7.2.9",
+            "FortiOS-7.2.8",
+            "FortiOS-7.2.7",
+            "FortiOS-7.2.6",
+            "FortiOS-7.2.5",
+            "FortiOS-7.2.4",
+            "FortiOS-7.2.3",
+            "FortiOS-7.2.2",
+            "FortiOS-7.2.1",
+            "FortiOS-7.2.0",
+            "FortiOS-7.0.20",
+            "FortiOS-7.0.19",
+            "FortiOS-7.0.18",
+            "FortiOS-7.0.17",
+            "FortiOS-7.0.16",
+            "FortiOS-7.0.15",
+            "FortiOS-7.0.14",
+            "FortiOS-7.0.13",
+            "FortiOS-7.0.12",
+            "FortiOS-7.0.11",
+            "FortiOS-7.0.10",
+            "FortiOS-7.0.9",
+            "FortiOS-7.0.8",
+            "FortiOS-7.0.7",
+            "FortiOS-7.0.6",
+            "FortiOS-7.0.5",
+            "FortiOS-7.0.4",
+            "FortiOS-7.0.3",
+            "FortiOS-7.0.2",
+            "FortiOS-7.0.1",
+            "FortiOS-7.0.0",
+            "FortiOS-6.4.17",
+            "FortiOS-6.4.16",
+            "FortiOS-6.4.15",
+            "FortiOS-6.4.14",
+            "FortiOS-6.4.13",
+            "FortiOS-6.4.12",
+            "FortiOS-6.4.11",
+            "FortiOS-6.4.10",
+            "FortiOS-6.4.9",
+            "FortiOS-6.4.8",
+            "FortiOS-6.4.7",
+            "FortiOS-6.4.6",
+            "FortiOS-6.4.5",
+            "FortiOS-6.4.4",
+            "FortiOS-6.4.3",
+            "FortiOS-6.4.2",
+            "FortiOS-6.4.1",
+            "FortiOS-6.4.0",
+            "FortiPAM-1.8.0",
+            "FortiPAM-1.7.2",
+            "FortiPAM-1.7.1",
+            "FortiPAM-1.7.0",
+            "FortiPAM-1.6.3",
+            "FortiPAM-1.6.2",
+            "FortiPAM-1.6.1",
+            "FortiPAM-1.6.0",
+            "FortiPAM-1.5.2",
+            "FortiPAM-1.5.1",
+            "FortiPAM-1.5.0",
+            "FortiPAM-1.4.4",
+            "FortiPAM-1.4.3",
+            "FortiPAM-1.4.2",
+            "FortiPAM-1.4.1",
+            "FortiPAM-1.4.0",
+            "FortiPAM-1.3.2",
+            "FortiPAM-1.3.1",
+            "FortiPAM-1.3.0",
+            "FortiPAM-1.2.1",
+            "FortiPAM-1.2.0",
+            "FortiPAM-1.1.3",
+            "FortiPAM-1.1.2",
+            "FortiPAM-1.1.1",
+            "FortiPAM-1.1.0",
+            "FortiPAM-1.0.4",
+            "FortiPAM-1.0.3",
+            "FortiPAM-1.0.2",
+            "FortiPAM-1.0.1",
+            "FortiPAM-1.0.0",
+            "FortiProxy-7.6.5",
+            "FortiProxy-7.6.4",
+            "FortiProxy-7.6.3",
+            "FortiProxy-7.6.2",
+            "FortiProxy-7.6.1",
+            "FortiProxy-7.6.0",
+            "FortiProxy-7.4.13",
+            "FortiProxy-7.4.12",
+            "FortiProxy-7.4.11",
+            "FortiProxy-7.4.10",
+            "FortiProxy-7.4.9",
+            "FortiProxy-7.4.8",
+            "FortiProxy-7.4.7",
+            "FortiProxy-7.4.6",
+            "FortiProxy-7.4.5",
+            "FortiProxy-7.4.4",
+            "FortiProxy-7.4.3",
+            "FortiProxy-7.4.2",
+            "FortiProxy-7.4.1",
+            "FortiProxy-7.4.0",
+            "FortiProxy-7.2.17",
+            "FortiProxy-7.2.16",
+            "FortiProxy-7.2.15",
+            "FortiProxy-7.2.14",
+            "FortiProxy-7.2.13",
+            "FortiProxy-7.2.12",
+            "FortiProxy-7.2.11",
+            "FortiProxy-7.2.10",
+            "FortiProxy-7.2.9",
+            "FortiProxy-7.2.8",
+            "FortiProxy-7.2.7",
+            "FortiProxy-7.2.6",
+            "FortiProxy-7.2.5",
+            "FortiProxy-7.2.4",
+            "FortiProxy-7.2.3",
+            "FortiProxy-7.2.2",
+            "FortiProxy-7.2.1",
+            "FortiProxy-7.2.0",
+            "FortiProxy-7.0.23",
+            "FortiProxy-7.0.22",
+            "FortiProxy-7.0.21",
+            "FortiProxy-7.0.20",
+            "FortiProxy-7.0.19",
+            "FortiProxy-7.0.18",
+            "FortiProxy-7.0.17",
+            "FortiProxy-7.0.16",
+            "FortiProxy-7.0.15",
+            "FortiProxy-7.0.14",
+            "FortiProxy-7.0.13",
+            "FortiProxy-7.0.12",
+            "FortiProxy-7.0.11",
+            "FortiProxy-7.0.10",
+            "FortiProxy-7.0.9",
+            "FortiProxy-7.0.8",
+            "FortiProxy-7.0.7",
+            "FortiProxy-7.0.6",
+            "FortiProxy-7.0.5",
+            "FortiProxy-7.0.4",
+            "FortiProxy-7.0.3",
+            "FortiProxy-7.0.2",
+            "FortiProxy-7.0.1",
+            "FortiProxy-7.0.0"
           ]
         }
       },
@@ -287,7 +1601,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-07-14T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

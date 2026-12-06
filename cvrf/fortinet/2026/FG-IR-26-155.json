@@ -13,75 +13,19 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiSIEMWindowsAgent 7.5",
+              "@Name": "7.4.1",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 7.5",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.5"
+                "#text": "FortiSIEMWindowsAgent 7.4.1",
+                "@ProductID": "FortiSIEMWindowsAgent-7.4.1"
               }
             },
             {
-              "@Name": "FortiSIEMWindowsAgent 7.4",
+              "@Name": "7.4.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 7.4",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.4"
-              }
-            },
-            {
-              "@Name": "FortiSIEMWindowsAgent 7.3",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 7.3",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.3"
-              }
-            },
-            {
-              "@Name": "FortiSIEMWindowsAgent 7.2",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 7.2",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.2"
-              }
-            },
-            {
-              "@Name": "FortiSIEMWindowsAgent 7.1",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 7.1",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.1"
-              }
-            },
-            {
-              "@Name": "FortiSIEMWindowsAgent 5.0",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 5.0",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 5.0"
-              }
-            },
-            {
-              "@Name": "FortiSIEMWindowsAgent 4.4",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 4.4",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 4.4"
-              }
-            },
-            {
-              "@Name": "FortiSIEMWindowsAgent 4.3",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 4.3",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 4.3"
-              }
-            },
-            {
-              "@Name": "FortiSIEMWindowsAgent 4.2",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiSIEMWindowsAgent FortiSIEMWindowsAgent 4.2",
-                "@ProductID": "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 4.2"
+                "#text": "FortiSIEMWindowsAgent 7.4.0",
+                "@ProductID": "FortiSIEMWindowsAgent-7.4.0"
               }
             }
           ]
@@ -92,7 +36,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "6.9",
+          "BaseScoreV3": "7.5",
+          "TemporalScoreV3": "6.7",
           "VectorV3": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
         }
       },
@@ -100,15 +45,8 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.5",
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.4",
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.3",
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.2",
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 7.1",
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 5.0",
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 4.4",
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 4.3",
-            "FortiSIEMWindowsAgent-FortiSIEMWindowsAgent 4.2"
+            "FortiSIEMWindowsAgent-7.4.1",
+            "FortiSIEMWindowsAgent-7.4.0"
           ]
         }
       },
@@ -170,7 +108,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-07-14T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

@@ -13,27 +13,267 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiPortal 7.4",
+              "@Name": "7.4.7",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiPortal FortiPortal 7.4",
-                "@ProductID": "FortiPortal-FortiPortal 7.4"
+                "#text": "FortiPortal 7.4.7",
+                "@ProductID": "FortiPortal-7.4.7"
               }
             },
             {
-              "@Name": "FortiPortal 7.2",
+              "@Name": "7.4.6",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiPortal FortiPortal 7.2",
-                "@ProductID": "FortiPortal-FortiPortal 7.2"
+                "#text": "FortiPortal 7.4.6",
+                "@ProductID": "FortiPortal-7.4.6"
               }
             },
             {
-              "@Name": "FortiPortal 7.0",
+              "@Name": "7.4.5",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiPortal FortiPortal 7.0",
-                "@ProductID": "FortiPortal-FortiPortal 7.0"
+                "#text": "FortiPortal 7.4.5",
+                "@ProductID": "FortiPortal-7.4.5"
+              }
+            },
+            {
+              "@Name": "7.4.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.4.4",
+                "@ProductID": "FortiPortal-7.4.4"
+              }
+            },
+            {
+              "@Name": "7.4.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.4.3",
+                "@ProductID": "FortiPortal-7.4.3"
+              }
+            },
+            {
+              "@Name": "7.4.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.4.2",
+                "@ProductID": "FortiPortal-7.4.2"
+              }
+            },
+            {
+              "@Name": "7.4.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.4.1",
+                "@ProductID": "FortiPortal-7.4.1"
+              }
+            },
+            {
+              "@Name": "7.4.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.4.0",
+                "@ProductID": "FortiPortal-7.4.0"
+              }
+            },
+            {
+              "@Name": "7.2.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.8",
+                "@ProductID": "FortiPortal-7.2.8"
+              }
+            },
+            {
+              "@Name": "7.2.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.7",
+                "@ProductID": "FortiPortal-7.2.7"
+              }
+            },
+            {
+              "@Name": "7.2.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.6",
+                "@ProductID": "FortiPortal-7.2.6"
+              }
+            },
+            {
+              "@Name": "7.2.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.5",
+                "@ProductID": "FortiPortal-7.2.5"
+              }
+            },
+            {
+              "@Name": "7.2.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.4",
+                "@ProductID": "FortiPortal-7.2.4"
+              }
+            },
+            {
+              "@Name": "7.2.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.3",
+                "@ProductID": "FortiPortal-7.2.3"
+              }
+            },
+            {
+              "@Name": "7.2.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.2",
+                "@ProductID": "FortiPortal-7.2.2"
+              }
+            },
+            {
+              "@Name": "7.2.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.1",
+                "@ProductID": "FortiPortal-7.2.1"
+              }
+            },
+            {
+              "@Name": "7.2.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.2.0",
+                "@ProductID": "FortiPortal-7.2.0"
+              }
+            },
+            {
+              "@Name": "7.0.15",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.15",
+                "@ProductID": "FortiPortal-7.0.15"
+              }
+            },
+            {
+              "@Name": "7.0.14",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.14",
+                "@ProductID": "FortiPortal-7.0.14"
+              }
+            },
+            {
+              "@Name": "7.0.13",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.13",
+                "@ProductID": "FortiPortal-7.0.13"
+              }
+            },
+            {
+              "@Name": "7.0.12",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.12",
+                "@ProductID": "FortiPortal-7.0.12"
+              }
+            },
+            {
+              "@Name": "7.0.11",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.11",
+                "@ProductID": "FortiPortal-7.0.11"
+              }
+            },
+            {
+              "@Name": "7.0.10",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.10",
+                "@ProductID": "FortiPortal-7.0.10"
+              }
+            },
+            {
+              "@Name": "7.0.9",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.9",
+                "@ProductID": "FortiPortal-7.0.9"
+              }
+            },
+            {
+              "@Name": "7.0.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.8",
+                "@ProductID": "FortiPortal-7.0.8"
+              }
+            },
+            {
+              "@Name": "7.0.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.7",
+                "@ProductID": "FortiPortal-7.0.7"
+              }
+            },
+            {
+              "@Name": "7.0.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.6",
+                "@ProductID": "FortiPortal-7.0.6"
+              }
+            },
+            {
+              "@Name": "7.0.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.5",
+                "@ProductID": "FortiPortal-7.0.5"
+              }
+            },
+            {
+              "@Name": "7.0.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.4",
+                "@ProductID": "FortiPortal-7.0.4"
+              }
+            },
+            {
+              "@Name": "7.0.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.3",
+                "@ProductID": "FortiPortal-7.0.3"
+              }
+            },
+            {
+              "@Name": "7.0.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.2",
+                "@ProductID": "FortiPortal-7.0.2"
+              }
+            },
+            {
+              "@Name": "7.0.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.1",
+                "@ProductID": "FortiPortal-7.0.1"
+              }
+            },
+            {
+              "@Name": "7.0.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPortal 7.0.0",
+                "@ProductID": "FortiPortal-7.0.0"
               }
             }
           ]
@@ -44,7 +284,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "6.2",
+          "BaseScoreV3": "6.5",
+          "TemporalScoreV3": "5.9",
           "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C"
         }
       },
@@ -52,9 +293,39 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiPortal-FortiPortal 7.4",
-            "FortiPortal-FortiPortal 7.2",
-            "FortiPortal-FortiPortal 7.0"
+            "FortiPortal-7.4.7",
+            "FortiPortal-7.4.6",
+            "FortiPortal-7.4.5",
+            "FortiPortal-7.4.4",
+            "FortiPortal-7.4.3",
+            "FortiPortal-7.4.2",
+            "FortiPortal-7.4.1",
+            "FortiPortal-7.4.0",
+            "FortiPortal-7.2.8",
+            "FortiPortal-7.2.7",
+            "FortiPortal-7.2.6",
+            "FortiPortal-7.2.5",
+            "FortiPortal-7.2.4",
+            "FortiPortal-7.2.3",
+            "FortiPortal-7.2.2",
+            "FortiPortal-7.2.1",
+            "FortiPortal-7.2.0",
+            "FortiPortal-7.0.15",
+            "FortiPortal-7.0.14",
+            "FortiPortal-7.0.13",
+            "FortiPortal-7.0.12",
+            "FortiPortal-7.0.11",
+            "FortiPortal-7.0.10",
+            "FortiPortal-7.0.9",
+            "FortiPortal-7.0.8",
+            "FortiPortal-7.0.7",
+            "FortiPortal-7.0.6",
+            "FortiPortal-7.0.5",
+            "FortiPortal-7.0.4",
+            "FortiPortal-7.0.3",
+            "FortiPortal-7.0.2",
+            "FortiPortal-7.0.1",
+            "FortiPortal-7.0.0"
           ]
         }
       },
@@ -111,7 +382,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-06-09T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

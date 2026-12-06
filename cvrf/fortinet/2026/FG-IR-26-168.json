@@ -13,19 +13,51 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiPAM Chrome Extension 8.0",
+              "@Name": "8.0.1",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiPAM Chrome Extension FortiPAM Chrome Extension 8.0",
-                "@ProductID": "FortiPAM Chrome Extension-FortiPAM Chrome Extension 8.0"
+                "#text": "FortiPAM Chrome Extension 8.0.1",
+                "@ProductID": "FortiPAM Chrome Extension-8.0.1"
               }
             },
             {
-              "@Name": "FortiPAM Chrome Extension 7.4",
+              "@Name": "8.0.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiPAM Chrome Extension FortiPAM Chrome Extension 7.4",
-                "@ProductID": "FortiPAM Chrome Extension-FortiPAM Chrome Extension 7.4"
+                "#text": "FortiPAM Chrome Extension 8.0.0",
+                "@ProductID": "FortiPAM Chrome Extension-8.0.0"
+              }
+            },
+            {
+              "@Name": "7.4.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPAM Chrome Extension 7.4.6",
+                "@ProductID": "FortiPAM Chrome Extension-7.4.6"
+              }
+            },
+            {
+              "@Name": "7.4.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPAM Chrome Extension 7.4.5",
+                "@ProductID": "FortiPAM Chrome Extension-7.4.5"
+              }
+            },
+            {
+              "@Name": "7.4.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPAM Chrome Extension 7.4.4",
+                "@ProductID": "FortiPAM Chrome Extension-7.4.4"
+              }
+            },
+            {
+              "@Name": "7.4.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiPAM Chrome Extension 7.4.3",
+                "@ProductID": "FortiPAM Chrome Extension-7.4.3"
               }
             }
           ]
@@ -36,16 +68,29 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "9.1",
-          "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:L/E:P/RL:O/RC:C"
+          "BaseScoreV3": "9.6",
+          "TemporalScoreV3": "9.1",
+          "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:L/E:P/RL:U/RC:C"
+        }
+      },
+      "Notes": {
+        "Note": {
+          "#text": "No",
+          "@Ordinal": "1",
+          "@Title": "Virtual Patch",
+          "@Type": "General"
         }
       },
       "ProductStatuses": {
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiPAM Chrome Extension-FortiPAM Chrome Extension 8.0",
-            "FortiPAM Chrome Extension-FortiPAM Chrome Extension 7.4"
+            "FortiPAM Chrome Extension-8.0.1",
+            "FortiPAM Chrome Extension-8.0.0",
+            "FortiPAM Chrome Extension-7.4.6",
+            "FortiPAM Chrome Extension-7.4.5",
+            "FortiPAM Chrome Extension-7.4.4",
+            "FortiPAM Chrome Extension-7.4.3"
           ]
         }
       },
@@ -107,7 +152,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-09-08T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

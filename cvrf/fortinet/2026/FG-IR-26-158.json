@@ -8,59 +8,310 @@
       "Branch": {
         "@Name": "Fortinet",
         "@Type": "Vendor",
-        "Branch": {
-          "@Name": "FortiWeb",
-          "@Type": "Product Name",
-          "Branch": [
-            {
-              "@Name": "FortiWeb 8.0",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiWeb FortiWeb 8.0",
-                "@ProductID": "FortiWeb-FortiWeb 8.0"
+        "Branch": [
+          {
+            "@Name": "FortiWeb",
+            "@Type": "Product Name",
+            "Branch": [
+              {
+                "@Name": "8.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 8.0.2",
+                  "@ProductID": "FortiWeb-8.0.2"
+                }
+              },
+              {
+                "@Name": "8.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 8.0.1",
+                  "@ProductID": "FortiWeb-8.0.1"
+                }
+              },
+              {
+                "@Name": "8.0.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 8.0.0",
+                  "@ProductID": "FortiWeb-8.0.0"
+                }
+              },
+              {
+                "@Name": "7.6.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.6.6",
+                  "@ProductID": "FortiWeb-7.6.6"
+                }
+              },
+              {
+                "@Name": "7.6.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.6.5",
+                  "@ProductID": "FortiWeb-7.6.5"
+                }
+              },
+              {
+                "@Name": "7.6.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.6.4",
+                  "@ProductID": "FortiWeb-7.6.4"
+                }
+              },
+              {
+                "@Name": "7.6.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.6.3",
+                  "@ProductID": "FortiWeb-7.6.3"
+                }
+              },
+              {
+                "@Name": "7.6.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.6.2",
+                  "@ProductID": "FortiWeb-7.6.2"
+                }
+              },
+              {
+                "@Name": "7.6.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.6.1",
+                  "@ProductID": "FortiWeb-7.6.1"
+                }
+              },
+              {
+                "@Name": "7.6.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.6.0",
+                  "@ProductID": "FortiWeb-7.6.0"
+                }
+              },
+              {
+                "@Name": "7.4.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.11",
+                  "@ProductID": "FortiWeb-7.4.11"
+                }
+              },
+              {
+                "@Name": "7.4.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.10",
+                  "@ProductID": "FortiWeb-7.4.10"
+                }
+              },
+              {
+                "@Name": "7.4.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.9",
+                  "@ProductID": "FortiWeb-7.4.9"
+                }
+              },
+              {
+                "@Name": "7.4.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.8",
+                  "@ProductID": "FortiWeb-7.4.8"
+                }
+              },
+              {
+                "@Name": "7.4.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.7",
+                  "@ProductID": "FortiWeb-7.4.7"
+                }
+              },
+              {
+                "@Name": "7.4.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.6",
+                  "@ProductID": "FortiWeb-7.4.6"
+                }
+              },
+              {
+                "@Name": "7.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.5",
+                  "@ProductID": "FortiWeb-7.4.5"
+                }
+              },
+              {
+                "@Name": "7.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.4",
+                  "@ProductID": "FortiWeb-7.4.4"
+                }
+              },
+              {
+                "@Name": "7.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.3",
+                  "@ProductID": "FortiWeb-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.2",
+                  "@ProductID": "FortiWeb-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.1",
+                  "@ProductID": "FortiWeb-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.4.0",
+                  "@ProductID": "FortiWeb-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.12",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.12",
+                  "@ProductID": "FortiWeb-7.2.12"
+                }
+              },
+              {
+                "@Name": "7.2.11",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.11",
+                  "@ProductID": "FortiWeb-7.2.11"
+                }
+              },
+              {
+                "@Name": "7.2.10",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.10",
+                  "@ProductID": "FortiWeb-7.2.10"
+                }
+              },
+              {
+                "@Name": "7.2.9",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.9",
+                  "@ProductID": "FortiWeb-7.2.9"
+                }
+              },
+              {
+                "@Name": "7.2.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.8",
+                  "@ProductID": "FortiWeb-7.2.8"
+                }
+              },
+              {
+                "@Name": "7.2.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.7",
+                  "@ProductID": "FortiWeb-7.2.7"
+                }
+              },
+              {
+                "@Name": "7.2.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.6",
+                  "@ProductID": "FortiWeb-7.2.6"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.5",
+                  "@ProductID": "FortiWeb-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.4",
+                  "@ProductID": "FortiWeb-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.3",
+                  "@ProductID": "FortiWeb-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.2",
+                  "@ProductID": "FortiWeb-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.1",
+                  "@ProductID": "FortiWeb-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb 7.2.0",
+                  "@ProductID": "FortiWeb-7.2.0"
+                }
+              },
+              {
+                "@Name": "FortiWeb 7.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiWeb FortiWeb 7.0",
+                  "@ProductID": "FortiWeb-FortiWeb 7.0"
+                }
               }
-            },
-            {
-              "@Name": "FortiWeb 7.6",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiWeb FortiWeb 7.6",
-                "@ProductID": "FortiWeb-FortiWeb 7.6"
-              }
-            },
-            {
-              "@Name": "FortiWeb 7.4",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiWeb FortiWeb 7.4",
-                "@ProductID": "FortiWeb-FortiWeb 7.4"
-              }
-            },
-            {
-              "@Name": "FortiWeb 7.2",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiWeb FortiWeb 7.2",
-                "@ProductID": "FortiWeb-FortiWeb 7.2"
-              }
-            },
-            {
-              "@Name": "FortiWeb 7.0",
-              "@Type": "Product Version",
-              "FullProductName": {
-                "#text": "FortiWeb FortiWeb 7.0",
-                "@ProductID": "FortiWeb-FortiWeb 7.0"
-              }
-            }
-          ]
-        }
+            ]
+          }
+        ]
       }
     },
     "Vulnerability": {
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "8.8",
+          "BaseScoreV3": "9.8",
+          "TemporalScoreV3": "8.8",
           "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
         }
       },
@@ -68,10 +319,41 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiWeb-FortiWeb 8.0",
-            "FortiWeb-FortiWeb 7.6",
-            "FortiWeb-FortiWeb 7.4",
-            "FortiWeb-FortiWeb 7.2",
+            "FortiWeb-8.0.2",
+            "FortiWeb-8.0.1",
+            "FortiWeb-8.0.0",
+            "FortiWeb-7.6.6",
+            "FortiWeb-7.6.5",
+            "FortiWeb-7.6.4",
+            "FortiWeb-7.6.3",
+            "FortiWeb-7.6.2",
+            "FortiWeb-7.6.1",
+            "FortiWeb-7.6.0",
+            "FortiWeb-7.4.11",
+            "FortiWeb-7.4.10",
+            "FortiWeb-7.4.9",
+            "FortiWeb-7.4.8",
+            "FortiWeb-7.4.7",
+            "FortiWeb-7.4.6",
+            "FortiWeb-7.4.5",
+            "FortiWeb-7.4.4",
+            "FortiWeb-7.4.3",
+            "FortiWeb-7.4.2",
+            "FortiWeb-7.4.1",
+            "FortiWeb-7.4.0",
+            "FortiWeb-7.2.12",
+            "FortiWeb-7.2.11",
+            "FortiWeb-7.2.10",
+            "FortiWeb-7.2.9",
+            "FortiWeb-7.2.8",
+            "FortiWeb-7.2.7",
+            "FortiWeb-7.2.6",
+            "FortiWeb-7.2.5",
+            "FortiWeb-7.2.4",
+            "FortiWeb-7.2.3",
+            "FortiWeb-7.2.2",
+            "FortiWeb-7.2.1",
+            "FortiWeb-7.2.0",
             "FortiWeb-FortiWeb 7.0"
           ]
         }
@@ -160,7 +442,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-08-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

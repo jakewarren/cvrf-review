@@ -13,35 +13,51 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiOS 8.0",
+              "@Name": "7.6.6",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 8.0",
-                "@ProductID": "FortiOS-FortiOS 8.0"
+                "#text": "FortiOS 7.6.6",
+                "@ProductID": "FortiOS-7.6.6"
               }
             },
             {
-              "@Name": "FortiOS 7.6",
+              "@Name": "7.6.5",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.6",
-                "@ProductID": "FortiOS-FortiOS 7.6"
+                "#text": "FortiOS 7.6.5",
+                "@ProductID": "FortiOS-7.6.5"
               }
             },
             {
-              "@Name": "FortiOS 7.4",
+              "@Name": "7.6.4",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.4",
-                "@ProductID": "FortiOS-FortiOS 7.4"
+                "#text": "FortiOS 7.6.4",
+                "@ProductID": "FortiOS-7.6.4"
               }
             },
             {
-              "@Name": "FortiOS 7.2",
+              "@Name": "7.6.3",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.2",
-                "@ProductID": "FortiOS-FortiOS 7.2"
+                "#text": "FortiOS 7.6.3",
+                "@ProductID": "FortiOS-7.6.3"
+              }
+            },
+            {
+              "@Name": "7.6.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.6.2",
+                "@ProductID": "FortiOS-7.6.2"
+              }
+            },
+            {
+              "@Name": "7.6.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.6.1",
+                "@ProductID": "FortiOS-7.6.1"
               }
             }
           ]
@@ -52,18 +68,29 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "5.1",
+          "BaseScoreV3": "5.6",
+          "TemporalScoreV3": "5.1",
           "VectorV3": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L/E:P/RL:O/RC:C"
+        }
+      },
+      "Notes": {
+        "Note": {
+          "#text": "Yes",
+          "@Ordinal": "1",
+          "@Title": "Virtual Patch",
+          "@Type": "General"
         }
       },
       "ProductStatuses": {
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiOS-FortiOS 8.0",
-            "FortiOS-FortiOS 7.6",
-            "FortiOS-FortiOS 7.4",
-            "FortiOS-FortiOS 7.2"
+            "FortiOS-7.6.6",
+            "FortiOS-7.6.5",
+            "FortiOS-7.6.4",
+            "FortiOS-7.6.3",
+            "FortiOS-7.6.2",
+            "FortiOS-7.6.1"
           ]
         }
       },
@@ -125,7 +152,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-08-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

@@ -13,35 +13,171 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiClientEMS 8.0",
+              "@Name": "7.4.5",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiClientEMS FortiClientEMS 8.0",
-                "@ProductID": "FortiClientEMS-FortiClientEMS 8.0"
+                "#text": "FortiClientEMS 7.4.5",
+                "@ProductID": "FortiClientEMS-7.4.5"
               }
             },
             {
-              "@Name": "FortiClientEMS 7.4",
+              "@Name": "7.4.4",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiClientEMS FortiClientEMS 7.4",
-                "@ProductID": "FortiClientEMS-FortiClientEMS 7.4"
+                "#text": "FortiClientEMS 7.4.4",
+                "@ProductID": "FortiClientEMS-7.4.4"
               }
             },
             {
-              "@Name": "FortiClientEMS 7.4",
+              "@Name": "7.4.3",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiClientEMS FortiClientEMS 7.4",
-                "@ProductID": "FortiClientEMS-FortiClientEMS 7.4"
+                "#text": "FortiClientEMS 7.4.3",
+                "@ProductID": "FortiClientEMS-7.4.3"
               }
             },
             {
-              "@Name": "FortiClientEMS 7.2",
+              "@Name": "7.4.1",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiClientEMS FortiClientEMS 7.2",
-                "@ProductID": "FortiClientEMS-FortiClientEMS 7.2"
+                "#text": "FortiClientEMS 7.4.1",
+                "@ProductID": "FortiClientEMS-7.4.1"
+              }
+            },
+            {
+              "@Name": "7.4.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.4.0",
+                "@ProductID": "FortiClientEMS-7.4.0"
+              }
+            },
+            {
+              "@Name": "7.2.15",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.15",
+                "@ProductID": "FortiClientEMS-7.2.15"
+              }
+            },
+            {
+              "@Name": "7.2.14",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.14",
+                "@ProductID": "FortiClientEMS-7.2.14"
+              }
+            },
+            {
+              "@Name": "7.2.13",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.13",
+                "@ProductID": "FortiClientEMS-7.2.13"
+              }
+            },
+            {
+              "@Name": "7.2.12",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.12",
+                "@ProductID": "FortiClientEMS-7.2.12"
+              }
+            },
+            {
+              "@Name": "7.2.11",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.11",
+                "@ProductID": "FortiClientEMS-7.2.11"
+              }
+            },
+            {
+              "@Name": "7.2.10",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.10",
+                "@ProductID": "FortiClientEMS-7.2.10"
+              }
+            },
+            {
+              "@Name": "7.2.9",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.9",
+                "@ProductID": "FortiClientEMS-7.2.9"
+              }
+            },
+            {
+              "@Name": "7.2.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.8",
+                "@ProductID": "FortiClientEMS-7.2.8"
+              }
+            },
+            {
+              "@Name": "7.2.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.7",
+                "@ProductID": "FortiClientEMS-7.2.7"
+              }
+            },
+            {
+              "@Name": "7.2.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.6",
+                "@ProductID": "FortiClientEMS-7.2.6"
+              }
+            },
+            {
+              "@Name": "7.2.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.5",
+                "@ProductID": "FortiClientEMS-7.2.5"
+              }
+            },
+            {
+              "@Name": "7.2.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.4",
+                "@ProductID": "FortiClientEMS-7.2.4"
+              }
+            },
+            {
+              "@Name": "7.2.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.3",
+                "@ProductID": "FortiClientEMS-7.2.3"
+              }
+            },
+            {
+              "@Name": "7.2.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.2",
+                "@ProductID": "FortiClientEMS-7.2.2"
+              }
+            },
+            {
+              "@Name": "7.2.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.1",
+                "@ProductID": "FortiClientEMS-7.2.1"
+              }
+            },
+            {
+              "@Name": "7.2.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientEMS 7.2.0",
+                "@ProductID": "FortiClientEMS-7.2.0"
               }
             }
           ]
@@ -52,7 +188,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "6.7",
+          "BaseScoreV3": "7.5",
+          "TemporalScoreV3": "6.7",
           "VectorV3": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
         }
       },
@@ -60,10 +197,27 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiClientEMS-FortiClientEMS 8.0",
-            "FortiClientEMS-FortiClientEMS 7.4",
-            "FortiClientEMS-FortiClientEMS 7.4",
-            "FortiClientEMS-FortiClientEMS 7.2"
+            "FortiClientEMS-7.4.5",
+            "FortiClientEMS-7.4.4",
+            "FortiClientEMS-7.4.3",
+            "FortiClientEMS-7.4.1",
+            "FortiClientEMS-7.4.0",
+            "FortiClientEMS-7.2.15",
+            "FortiClientEMS-7.2.14",
+            "FortiClientEMS-7.2.13",
+            "FortiClientEMS-7.2.12",
+            "FortiClientEMS-7.2.11",
+            "FortiClientEMS-7.2.10",
+            "FortiClientEMS-7.2.9",
+            "FortiClientEMS-7.2.8",
+            "FortiClientEMS-7.2.7",
+            "FortiClientEMS-7.2.6",
+            "FortiClientEMS-7.2.5",
+            "FortiClientEMS-7.2.4",
+            "FortiClientEMS-7.2.3",
+            "FortiClientEMS-7.2.2",
+            "FortiClientEMS-7.2.1",
+            "FortiClientEMS-7.2.0"
           ]
         }
       },
@@ -125,7 +279,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-07-14T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },
