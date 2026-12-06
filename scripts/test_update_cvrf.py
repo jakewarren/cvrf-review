@@ -27,6 +27,10 @@ def cvrf_xml(title, products):
 OLD = cvrf_xml("old", ["FortiOS-7.0.14"])
 NEW = cvrf_xml("new", ["FortiOS-7.0.14", "FortiOS-7.0.18"])
 NEW_EMPTY = cvrf_xml("new", [])
+NEW_EMPTY_STATUS = NEW_EMPTY.replace(
+    "</Vulnerability>",
+    '<ProductStatuses><Status Type="Known Affected"/></ProductStatuses></Vulnerability>',
+)
 
 
 class UpdateTest(unittest.TestCase):
@@ -37,6 +41,7 @@ class UpdateTest(unittest.TestCase):
             ("copy in another year is not saved again", {"2024": OLD}, NEW, False, {"2024": "old"}),
             ("refresh updates the copy in place", {"2024": OLD}, NEW, True, {"2024": "new"}),
             ("refresh keeps a product list over none", {"2024": OLD}, NEW_EMPTY, True, {"2024": "old"}),
+            ("refresh keeps a product list over an empty status", {"2024": OLD}, NEW_EMPTY_STATUS, True, {"2024": "old"}),
             ("refresh updates when neither has products", {"2024": cvrf_xml("old", [])}, NEW_EMPTY, True, {"2024": "new"}),
             ("refresh ignores a non-CVRF response", {"2024": cvrf_xml("old", [])}, "<html/>", True, {"2024": "old"}),
         ]

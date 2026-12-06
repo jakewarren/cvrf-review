@@ -17,8 +17,8 @@ SLEEP_SECONDS = 30  # Sleep between CVRF requests to avoid rate limiting
 def has_products(data):
     """Raises if data is not a CVRF document."""
     vuln = data["cvrf:cvrfdoc"]["Vulnerability"]
-    status = (vuln.get("ProductStatuses") or {}).get("Status")
-    return bool(status)
+    status = (vuln.get("ProductStatuses") or {}).get("Status") or {}
+    return bool(status.get("ProductID"))
 
 
 def main(refresh=False):
