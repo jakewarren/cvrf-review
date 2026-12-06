@@ -10,6 +10,7 @@ import (
 	"os"
 	"path"
 	"regexp"
+	"slices"
 	"strconv"
 	"strings"
 
@@ -151,7 +152,6 @@ var fortinetVersionCmd = &cobra.Command{
 // affecting the specified product and version.
 func getAffectedAdvisories(product, version string) ([]fortinet.CVRF, error) {
     base := "cvrf/fortinet"
-    productID := fmt.Sprintf("%s-%s", strings.TrimSpace(product), strings.TrimSpace(version))
 
     // Use fs.Glob to avoid directory reads in WASM.
     // Matches paths like cvrf/fortinet/2024/FG-IR-XXXX-XXXX.json
@@ -246,7 +246,7 @@ func getAffectedAdvisories(product, version string) ([]fortinet.CVRF, error) {
 				return nil, err
 			}
 
-			if !contains(advisory.Vulnerability.ProductStatuses.Status.ProductID, productID) {
+			if !affects(advisory.Vulnerability.ProductStatuses.Status.ProductID, strings.TrimSpace(product), strings.TrimSpace(version)) {
 				continue
 			}
 
@@ -314,6 +314,20 @@ func contains(slice []string, target string) bool {
 		}
 	}
 	return false
+}
+
+// affects reports whether ids cover version X.Y.Z of product. Some 2026 advisories
+// list a whole branch ("FortiOS-FortiOS 7.0") even if only part of it is affected,
+// so that form counts only when ids has no exact versions for the branch.
+func affects(ids []string, product, version string) bool {
+	if contains(ids, product+"-"+version) {
+		return true
+	}
+	branch := version[:strings.LastIndex(version, ".")+1] // "7.0."
+	return contains(ids, product+"-"+product+" "+strings.TrimSuffix(branch, ".")) &&
+		!slices.ContainsFunc(ids, func(id string) bool {
+			return strings.HasPrefix(strings.TrimSpace(id), product+"-"+branch)
+		})
 }
 
 // process the CVRF to determine if it matches any filters provided by the user. Returns true if the CVRF matches the filters and should be processed

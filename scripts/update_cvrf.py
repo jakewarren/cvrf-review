@@ -40,7 +40,7 @@ def keep_dropped_branches(new, stored):
     new, stored = new["cvrf:cvrfdoc"], stored["cvrf:cvrfdoc"]
     status = new["Vulnerability"]["ProductStatuses"]["Status"]
     new_ids = as_list(status["ProductID"])
-    # Lookups need exact versions, so a whole-branch entry doesn't count as listing the branch
+    # Exact versions are more precise, so a whole-branch entry doesn't count as listing the branch
     listed = {release_branch(i) for i in new_ids if i.startswith(release_branch(i))}
     kept = [
         i
