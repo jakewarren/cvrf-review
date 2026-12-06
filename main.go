@@ -201,6 +201,13 @@ func getAffectedAdvisories(product, version string) ([]fortinet.CVRF, error) {
 				}
 			}
 
+			if tracking, ok := doc["DocumentTracking"].(map[string]interface{}); ok {
+				if history, ok := tracking["RevisionHistory"].(map[string]interface{}); ok {
+					if r, ok := history["Revision"]; ok {
+						history["Revision"] = toInterfaceSlice(r)
+					}
+				}
+			}
 			if notes, ok := doc["DocumentNotes"].(map[string]interface{}); ok {
 				if n, ok := notes["Note"]; ok {
 					notes["Note"] = toInterfaceSlice(n)
