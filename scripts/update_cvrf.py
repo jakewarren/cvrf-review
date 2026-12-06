@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 import os
+import sys
+import glob
 import json
 import datetime
 import time
@@ -12,7 +14,14 @@ USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTM
 SLEEP_SECONDS = 30  # Sleep between CVRF requests to avoid rate limiting
 
 
-def main():
+def has_products(data):
+    """Raises if data is not a CVRF document."""
+    vuln = data["cvrf:cvrfdoc"]["Vulnerability"]
+    status = (vuln.get("ProductStatuses") or {}).get("Status")
+    return bool(status)
+
+
+def main(refresh=False):
     try:
         resp = requests.get(FEED_URL, headers={"User-Agent": USER_AGENT}, timeout=30)
         resp.raise_for_status()
@@ -56,7 +65,11 @@ def main():
         vuln_id = link.rstrip("/").split("/")[-1]
         out_dir = os.path.join("cvrf", "fortinet", str(year))
         out_path = os.path.join(out_dir, f"{vuln_id}.json")
-        if os.path.exists(out_path):
+        # An advisory may already be stored under a different year
+        existing = glob.glob(os.path.join("cvrf", "fortinet", "*", f"{vuln_id}.json"))
+        if existing:
+            out_path = existing[0]
+        if existing and not refresh:
             print(f"Skipping {vuln_id}, already exists")
             continue
 
@@ -89,6 +102,7 @@ def main():
             continue
         try:
             data = xmltodict.parse(cvrf_resp.text)
+            new_has_products = has_products(data)
         except ET.ParseError as e:
             print(f"Error: XML parse error for {vuln_id}: Malformed XML")
             failed_advisories.append((vuln_id, "XML parse error"))
@@ -99,7 +113,13 @@ def main():
             failed_advisories.append((vuln_id, f"Parse error: {type(e).__name__}"))
             time.sleep(SLEEP_SECONDS)
             continue
-        os.makedirs(out_dir, exist_ok=True)
+        if existing and not new_has_products:
+            with open(out_path, encoding="utf-8") as f:
+                if has_products(json.load(f)):
+                    print(f"Keeping {out_path}, new version has no product list")
+                    time.sleep(SLEEP_SECONDS)
+                    continue
+        os.makedirs(os.path.dirname(out_path), exist_ok=True)
         try:
             with open(out_path, "w", encoding="utf-8") as f:
                 json.dump(data, f, indent=2, ensure_ascii=False, sort_keys=True)
@@ -119,4 +139,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(refresh="--refresh" in sys.argv[1:])
