@@ -38,7 +38,7 @@ type CVRF struct {
 		Status          string `xml:"Status" json:"status,omitempty"`
 		Version         string `xml:"Version" json:"version,omitempty"`
 		RevisionHistory struct {
-			Revision struct {
+			Revision []struct {
 				Number      string `xml:"Number" json:"number,omitempty"`
 				Date        string `xml:"Date" json:"date,omitempty"`
 				Description string `xml:"Description" json:"description,omitempty"`

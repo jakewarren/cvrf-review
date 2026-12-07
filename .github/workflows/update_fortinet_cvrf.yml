@@ -2,7 +2,8 @@ name: update-fortinet-cvrf
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 0 * * 1-6' # new advisories only
+    - cron: '0 0 * * 0' # also refresh stored advisories still in the feed
   workflow_dispatch:
 
 permissions:
@@ -24,8 +25,10 @@ jobs:
           python-version: '3.x'
       - name: Install dependencies
         run: pip install requests xmltodict
+      - name: Test updater
+        run: python -m unittest discover scripts
       - name: Update Fortinet CVRF data
-        run: python scripts/update_cvrf.py
+        run: python scripts/update_cvrf.py ${{ github.event.schedule == '0 0 * * 0' && '--refresh' || '' }}
       - name: Update manifest
         run: python scripts/update_manifest.py
       - name: Commit changes
