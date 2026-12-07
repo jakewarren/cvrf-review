@@ -13,35 +13,155 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiMail 8.0",
+              "@Name": "7.6.3",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiMail FortiMail 8.0",
-                "@ProductID": "FortiMail-FortiMail 8.0"
+                "#text": "FortiMail 7.6.3",
+                "@ProductID": "FortiMail-7.6.3"
               }
             },
             {
-              "@Name": "FortiMail 7.6",
+              "@Name": "7.6.2",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiMail FortiMail 7.6",
-                "@ProductID": "FortiMail-FortiMail 7.6"
+                "#text": "FortiMail 7.6.2",
+                "@ProductID": "FortiMail-7.6.2"
               }
             },
             {
-              "@Name": "FortiMail 7.4",
+              "@Name": "7.6.1",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiMail FortiMail 7.4",
-                "@ProductID": "FortiMail-FortiMail 7.4"
+                "#text": "FortiMail 7.6.1",
+                "@ProductID": "FortiMail-7.6.1"
               }
             },
             {
-              "@Name": "FortiMail 7.2",
+              "@Name": "7.6.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiMail FortiMail 7.2",
-                "@ProductID": "FortiMail-FortiMail 7.2"
+                "#text": "FortiMail 7.6.0",
+                "@ProductID": "FortiMail-7.6.0"
+              }
+            },
+            {
+              "@Name": "7.4.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.4.5",
+                "@ProductID": "FortiMail-7.4.5"
+              }
+            },
+            {
+              "@Name": "7.4.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.4.4",
+                "@ProductID": "FortiMail-7.4.4"
+              }
+            },
+            {
+              "@Name": "7.4.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.4.3",
+                "@ProductID": "FortiMail-7.4.3"
+              }
+            },
+            {
+              "@Name": "7.4.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.4.2",
+                "@ProductID": "FortiMail-7.4.2"
+              }
+            },
+            {
+              "@Name": "7.4.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.4.1",
+                "@ProductID": "FortiMail-7.4.1"
+              }
+            },
+            {
+              "@Name": "7.4.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.4.0",
+                "@ProductID": "FortiMail-7.4.0"
+              }
+            },
+            {
+              "@Name": "7.2.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.8",
+                "@ProductID": "FortiMail-7.2.8"
+              }
+            },
+            {
+              "@Name": "7.2.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.7",
+                "@ProductID": "FortiMail-7.2.7"
+              }
+            },
+            {
+              "@Name": "7.2.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.6",
+                "@ProductID": "FortiMail-7.2.6"
+              }
+            },
+            {
+              "@Name": "7.2.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.5",
+                "@ProductID": "FortiMail-7.2.5"
+              }
+            },
+            {
+              "@Name": "7.2.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.4",
+                "@ProductID": "FortiMail-7.2.4"
+              }
+            },
+            {
+              "@Name": "7.2.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.3",
+                "@ProductID": "FortiMail-7.2.3"
+              }
+            },
+            {
+              "@Name": "7.2.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.2",
+                "@ProductID": "FortiMail-7.2.2"
+              }
+            },
+            {
+              "@Name": "7.2.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.1",
+                "@ProductID": "FortiMail-7.2.1"
+              }
+            },
+            {
+              "@Name": "7.2.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiMail 7.2.0",
+                "@ProductID": "FortiMail-7.2.0"
               }
             }
           ]
@@ -68,10 +188,25 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiMail-FortiMail 8.0",
-            "FortiMail-FortiMail 7.6",
-            "FortiMail-FortiMail 7.4",
-            "FortiMail-FortiMail 7.2"
+            "FortiMail-7.6.3",
+            "FortiMail-7.6.2",
+            "FortiMail-7.6.1",
+            "FortiMail-7.6.0",
+            "FortiMail-7.4.5",
+            "FortiMail-7.4.4",
+            "FortiMail-7.4.3",
+            "FortiMail-7.4.2",
+            "FortiMail-7.4.1",
+            "FortiMail-7.4.0",
+            "FortiMail-7.2.8",
+            "FortiMail-7.2.7",
+            "FortiMail-7.2.6",
+            "FortiMail-7.2.5",
+            "FortiMail-7.2.4",
+            "FortiMail-7.2.3",
+            "FortiMail-7.2.2",
+            "FortiMail-7.2.1",
+            "FortiMail-7.2.0"
           ]
         }
       },

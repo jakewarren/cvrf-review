@@ -53,6 +53,8 @@ Use "cvrf-review [command] --help" for more information about a command.
 cvrf-review fortinet affected --product FortiOS --version 6.4.10
 ```
 
+A few 2026 advisories name a whole release branch (e.g. `FortiOS 7.0`) instead of exact versions. These match every version in that branch, including ones that may already be fixed, so check the linked advisory.
+
 ## Web Interface
 
 A WebAssembly-based front end is available for running the CLI in a browser. The GitHub Pages workflow builds the WASM binary automatically. For local testing, copy the runtime stub and build the module, then open `index.html` from a static file server.

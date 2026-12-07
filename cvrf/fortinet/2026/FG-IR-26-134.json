@@ -13,43 +13,259 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiNDR 7.6",
+              "@Name": "7.6.2",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiNDR FortiNDR 7.6",
-                "@ProductID": "FortiNDR-FortiNDR 7.6"
+                "#text": "FortiNDR 7.6.2",
+                "@ProductID": "FortiNDR-7.6.2"
               }
             },
             {
-              "@Name": "FortiNDR 7.4",
+              "@Name": "7.6.1",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiNDR FortiNDR 7.4",
-                "@ProductID": "FortiNDR-FortiNDR 7.4"
+                "#text": "FortiNDR 7.6.1",
+                "@ProductID": "FortiNDR-7.6.1"
               }
             },
             {
-              "@Name": "FortiNDR 7.2",
+              "@Name": "7.6.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiNDR FortiNDR 7.2",
-                "@ProductID": "FortiNDR-FortiNDR 7.2"
+                "#text": "FortiNDR 7.6.0",
+                "@ProductID": "FortiNDR-7.6.0"
               }
             },
             {
-              "@Name": "FortiNDR 7.1",
+              "@Name": "7.4.9",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiNDR FortiNDR 7.1",
-                "@ProductID": "FortiNDR-FortiNDR 7.1"
+                "#text": "FortiNDR 7.4.9",
+                "@ProductID": "FortiNDR-7.4.9"
               }
             },
             {
-              "@Name": "FortiNDR 7.0",
+              "@Name": "7.4.8",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiNDR FortiNDR 7.0",
-                "@ProductID": "FortiNDR-FortiNDR 7.0"
+                "#text": "FortiNDR 7.4.8",
+                "@ProductID": "FortiNDR-7.4.8"
+              }
+            },
+            {
+              "@Name": "7.4.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.4.7",
+                "@ProductID": "FortiNDR-7.4.7"
+              }
+            },
+            {
+              "@Name": "7.4.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.4.6",
+                "@ProductID": "FortiNDR-7.4.6"
+              }
+            },
+            {
+              "@Name": "7.4.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.4.5",
+                "@ProductID": "FortiNDR-7.4.5"
+              }
+            },
+            {
+              "@Name": "7.4.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.4.4",
+                "@ProductID": "FortiNDR-7.4.4"
+              }
+            },
+            {
+              "@Name": "7.4.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.4.3",
+                "@ProductID": "FortiNDR-7.4.3"
+              }
+            },
+            {
+              "@Name": "7.4.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.4.2",
+                "@ProductID": "FortiNDR-7.4.2"
+              }
+            },
+            {
+              "@Name": "7.4.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.4.1",
+                "@ProductID": "FortiNDR-7.4.1"
+              }
+            },
+            {
+              "@Name": "7.4.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.4.0",
+                "@ProductID": "FortiNDR-7.4.0"
+              }
+            },
+            {
+              "@Name": "7.2.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.2.6",
+                "@ProductID": "FortiNDR-7.2.6"
+              }
+            },
+            {
+              "@Name": "7.2.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.2.5",
+                "@ProductID": "FortiNDR-7.2.5"
+              }
+            },
+            {
+              "@Name": "7.2.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.2.4",
+                "@ProductID": "FortiNDR-7.2.4"
+              }
+            },
+            {
+              "@Name": "7.2.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.2.3",
+                "@ProductID": "FortiNDR-7.2.3"
+              }
+            },
+            {
+              "@Name": "7.2.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.2.2",
+                "@ProductID": "FortiNDR-7.2.2"
+              }
+            },
+            {
+              "@Name": "7.2.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.2.1",
+                "@ProductID": "FortiNDR-7.2.1"
+              }
+            },
+            {
+              "@Name": "7.2.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.2.0",
+                "@ProductID": "FortiNDR-7.2.0"
+              }
+            },
+            {
+              "@Name": "7.1.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.1.2",
+                "@ProductID": "FortiNDR-7.1.2"
+              }
+            },
+            {
+              "@Name": "7.1.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.1.1",
+                "@ProductID": "FortiNDR-7.1.1"
+              }
+            },
+            {
+              "@Name": "7.1.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.1.0",
+                "@ProductID": "FortiNDR-7.1.0"
+              }
+            },
+            {
+              "@Name": "7.0.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.8",
+                "@ProductID": "FortiNDR-7.0.8"
+              }
+            },
+            {
+              "@Name": "7.0.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.7",
+                "@ProductID": "FortiNDR-7.0.7"
+              }
+            },
+            {
+              "@Name": "7.0.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.6",
+                "@ProductID": "FortiNDR-7.0.6"
+              }
+            },
+            {
+              "@Name": "7.0.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.5",
+                "@ProductID": "FortiNDR-7.0.5"
+              }
+            },
+            {
+              "@Name": "7.0.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.4",
+                "@ProductID": "FortiNDR-7.0.4"
+              }
+            },
+            {
+              "@Name": "7.0.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.3",
+                "@ProductID": "FortiNDR-7.0.3"
+              }
+            },
+            {
+              "@Name": "7.0.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.2",
+                "@ProductID": "FortiNDR-7.0.2"
+              }
+            },
+            {
+              "@Name": "7.0.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.1",
+                "@ProductID": "FortiNDR-7.0.1"
+              }
+            },
+            {
+              "@Name": "7.0.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiNDR 7.0.0",
+                "@ProductID": "FortiNDR-7.0.0"
               }
             }
           ]
@@ -60,7 +276,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "5.1",
+          "BaseScoreV3": "5.4",
+          "TemporalScoreV3": "4.9",
           "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:X"
         }
       },
@@ -68,11 +285,38 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiNDR-FortiNDR 7.6",
-            "FortiNDR-FortiNDR 7.4",
-            "FortiNDR-FortiNDR 7.2",
-            "FortiNDR-FortiNDR 7.1",
-            "FortiNDR-FortiNDR 7.0"
+            "FortiNDR-7.6.2",
+            "FortiNDR-7.6.1",
+            "FortiNDR-7.6.0",
+            "FortiNDR-7.4.9",
+            "FortiNDR-7.4.8",
+            "FortiNDR-7.4.7",
+            "FortiNDR-7.4.6",
+            "FortiNDR-7.4.5",
+            "FortiNDR-7.4.4",
+            "FortiNDR-7.4.3",
+            "FortiNDR-7.4.2",
+            "FortiNDR-7.4.1",
+            "FortiNDR-7.4.0",
+            "FortiNDR-7.2.6",
+            "FortiNDR-7.2.5",
+            "FortiNDR-7.2.4",
+            "FortiNDR-7.2.3",
+            "FortiNDR-7.2.2",
+            "FortiNDR-7.2.1",
+            "FortiNDR-7.2.0",
+            "FortiNDR-7.1.2",
+            "FortiNDR-7.1.1",
+            "FortiNDR-7.1.0",
+            "FortiNDR-7.0.8",
+            "FortiNDR-7.0.7",
+            "FortiNDR-7.0.6",
+            "FortiNDR-7.0.5",
+            "FortiNDR-7.0.4",
+            "FortiNDR-7.0.3",
+            "FortiNDR-7.0.2",
+            "FortiNDR-7.0.1",
+            "FortiNDR-7.0.0"
           ]
         }
       },
@@ -134,7 +378,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-05-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

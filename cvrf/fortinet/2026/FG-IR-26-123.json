@@ -13,27 +13,203 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiOS 7.6",
+              "@Name": "7.6.3",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.6",
-                "@ProductID": "FortiOS-FortiOS 7.6"
+                "#text": "FortiOS 7.6.3",
+                "@ProductID": "FortiOS-7.6.3"
               }
             },
             {
-              "@Name": "FortiOS 7.4",
+              "@Name": "7.6.2",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.4",
-                "@ProductID": "FortiOS-FortiOS 7.4"
+                "#text": "FortiOS 7.6.2",
+                "@ProductID": "FortiOS-7.6.2"
               }
             },
             {
-              "@Name": "FortiOS 7.2",
+              "@Name": "7.6.1",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.2",
-                "@ProductID": "FortiOS-FortiOS 7.2"
+                "#text": "FortiOS 7.6.1",
+                "@ProductID": "FortiOS-7.6.1"
+              }
+            },
+            {
+              "@Name": "7.6.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.6.0",
+                "@ProductID": "FortiOS-7.6.0"
+              }
+            },
+            {
+              "@Name": "7.4.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.8",
+                "@ProductID": "FortiOS-7.4.8"
+              }
+            },
+            {
+              "@Name": "7.4.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.7",
+                "@ProductID": "FortiOS-7.4.7"
+              }
+            },
+            {
+              "@Name": "7.4.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.6",
+                "@ProductID": "FortiOS-7.4.6"
+              }
+            },
+            {
+              "@Name": "7.4.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.5",
+                "@ProductID": "FortiOS-7.4.5"
+              }
+            },
+            {
+              "@Name": "7.4.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.4",
+                "@ProductID": "FortiOS-7.4.4"
+              }
+            },
+            {
+              "@Name": "7.4.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.3",
+                "@ProductID": "FortiOS-7.4.3"
+              }
+            },
+            {
+              "@Name": "7.4.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.2",
+                "@ProductID": "FortiOS-7.4.2"
+              }
+            },
+            {
+              "@Name": "7.4.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.1",
+                "@ProductID": "FortiOS-7.4.1"
+              }
+            },
+            {
+              "@Name": "7.4.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.4.0",
+                "@ProductID": "FortiOS-7.4.0"
+              }
+            },
+            {
+              "@Name": "7.2.11",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.11",
+                "@ProductID": "FortiOS-7.2.11"
+              }
+            },
+            {
+              "@Name": "7.2.10",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.10",
+                "@ProductID": "FortiOS-7.2.10"
+              }
+            },
+            {
+              "@Name": "7.2.9",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.9",
+                "@ProductID": "FortiOS-7.2.9"
+              }
+            },
+            {
+              "@Name": "7.2.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.8",
+                "@ProductID": "FortiOS-7.2.8"
+              }
+            },
+            {
+              "@Name": "7.2.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.7",
+                "@ProductID": "FortiOS-7.2.7"
+              }
+            },
+            {
+              "@Name": "7.2.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.6",
+                "@ProductID": "FortiOS-7.2.6"
+              }
+            },
+            {
+              "@Name": "7.2.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.5",
+                "@ProductID": "FortiOS-7.2.5"
+              }
+            },
+            {
+              "@Name": "7.2.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.4",
+                "@ProductID": "FortiOS-7.2.4"
+              }
+            },
+            {
+              "@Name": "7.2.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.3",
+                "@ProductID": "FortiOS-7.2.3"
+              }
+            },
+            {
+              "@Name": "7.2.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.2",
+                "@ProductID": "FortiOS-7.2.2"
+              }
+            },
+            {
+              "@Name": "7.2.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.1",
+                "@ProductID": "FortiOS-7.2.1"
+              }
+            },
+            {
+              "@Name": "7.2.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiOS 7.2.0",
+                "@ProductID": "FortiOS-7.2.0"
               }
             }
           ]
@@ -44,17 +220,40 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "8.3",
-          "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+          "BaseScoreV3": "8.8",
+          "TemporalScoreV3": "8.3",
+          "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:U/RC:C"
         }
       },
       "ProductStatuses": {
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiOS-FortiOS 7.6",
-            "FortiOS-FortiOS 7.4",
-            "FortiOS-FortiOS 7.2"
+            "FortiOS-7.6.3",
+            "FortiOS-7.6.2",
+            "FortiOS-7.6.1",
+            "FortiOS-7.6.0",
+            "FortiOS-7.4.8",
+            "FortiOS-7.4.7",
+            "FortiOS-7.4.6",
+            "FortiOS-7.4.5",
+            "FortiOS-7.4.4",
+            "FortiOS-7.4.3",
+            "FortiOS-7.4.2",
+            "FortiOS-7.4.1",
+            "FortiOS-7.4.0",
+            "FortiOS-7.2.11",
+            "FortiOS-7.2.10",
+            "FortiOS-7.2.9",
+            "FortiOS-7.2.8",
+            "FortiOS-7.2.7",
+            "FortiOS-7.2.6",
+            "FortiOS-7.2.5",
+            "FortiOS-7.2.4",
+            "FortiOS-7.2.3",
+            "FortiOS-7.2.2",
+            "FortiOS-7.2.1",
+            "FortiOS-7.2.0"
           ]
         }
       },
@@ -116,7 +315,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-05-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

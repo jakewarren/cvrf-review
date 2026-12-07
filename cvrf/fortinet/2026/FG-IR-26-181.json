@@ -13,35 +13,35 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiOS 8.0",
+              "@Name": "8.0.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 8.0",
-                "@ProductID": "FortiOS-FortiOS 8.0"
+                "#text": "FortiOS 8.0.0",
+                "@ProductID": "FortiOS-8.0.0"
               }
             },
             {
-              "@Name": "FortiOS 7.6",
+              "@Name": "7.6.6",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.6",
-                "@ProductID": "FortiOS-FortiOS 7.6"
+                "#text": "FortiOS 7.6.6",
+                "@ProductID": "FortiOS-7.6.6"
               }
             },
             {
-              "@Name": "FortiOS 7.4",
+              "@Name": "7.6.5",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.4",
-                "@ProductID": "FortiOS-FortiOS 7.4"
+                "#text": "FortiOS 7.6.5",
+                "@ProductID": "FortiOS-7.6.5"
               }
             },
             {
-              "@Name": "FortiOS 7.2",
+              "@Name": "7.6.4",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiOS FortiOS 7.2",
-                "@ProductID": "FortiOS-FortiOS 7.2"
+                "#text": "FortiOS 7.6.4",
+                "@ProductID": "FortiOS-7.6.4"
               }
             }
           ]
@@ -68,10 +68,10 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiOS-FortiOS 8.0",
-            "FortiOS-FortiOS 7.6",
-            "FortiOS-FortiOS 7.4",
-            "FortiOS-FortiOS 7.2"
+            "FortiOS-8.0.0",
+            "FortiOS-7.6.6",
+            "FortiOS-7.6.5",
+            "FortiOS-7.6.4"
           ]
         }
       },
@@ -88,7 +88,7 @@
     },
     "cvrf:Acknowledgments": {
       "cvrf:Acknowledgment": {
-        "cvrf:Description": "Fortinet is pleased to thank Oded Weissman, and clxhzg with Tu Longfeng for reporting this vulnerability under responsible disclosure."
+        "cvrf:Description": "Internally discovered and reported by Addy Varma of Fortinet InfoSec team. Fortinet is also pleased to thank Oded Weissman, and clxhzg with Tu Longfeng for reporting this vulnerability under responsible disclosure."
       }
     },
     "cvrf:DocumentNotes": {

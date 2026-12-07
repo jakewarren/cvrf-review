@@ -14,35 +14,67 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiManager 8.0",
+                "@Name": "8.0.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 8.0",
-                  "@ProductID": "FortiManager-FortiManager 8.0"
+                  "#text": "FortiManager 8.0.0",
+                  "@ProductID": "FortiManager-8.0.0"
                 }
               },
               {
-                "@Name": "FortiManager 7.6",
+                "@Name": "7.6.6",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 7.6",
-                  "@ProductID": "FortiManager-FortiManager 7.6"
+                  "#text": "FortiManager 7.6.6",
+                  "@ProductID": "FortiManager-7.6.6"
                 }
               },
               {
-                "@Name": "FortiManager 7.4",
+                "@Name": "7.6.5",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 7.4",
-                  "@ProductID": "FortiManager-FortiManager 7.4"
+                  "#text": "FortiManager 7.6.5",
+                  "@ProductID": "FortiManager-7.6.5"
                 }
               },
               {
-                "@Name": "FortiManager 7.2",
+                "@Name": "7.6.4",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager FortiManager 7.2",
-                  "@ProductID": "FortiManager-FortiManager 7.2"
+                  "#text": "FortiManager 7.6.4",
+                  "@ProductID": "FortiManager-7.6.4"
+                }
+              },
+              {
+                "@Name": "7.6.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.3",
+                  "@ProductID": "FortiManager-7.6.3"
+                }
+              },
+              {
+                "@Name": "7.6.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.2",
+                  "@ProductID": "FortiManager-7.6.2"
+                }
+              },
+              {
+                "@Name": "7.6.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.1",
+                  "@ProductID": "FortiManager-7.6.1"
+                }
+              },
+              {
+                "@Name": "7.6.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.0",
+                  "@ProductID": "FortiManager-7.6.0"
                 }
               }
             ]
@@ -52,35 +84,43 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiManager Cloud 8.0",
+                "@Name": "7.6.6",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager Cloud FortiManager Cloud 8.0",
-                  "@ProductID": "FortiManager Cloud-FortiManager Cloud 8.0"
+                  "#text": "FortiManager Cloud 7.6.6",
+                  "@ProductID": "FortiManager Cloud-7.6.6"
                 }
               },
               {
-                "@Name": "FortiManager Cloud 7.6",
+                "@Name": "7.6.5",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager Cloud FortiManager Cloud 7.6",
-                  "@ProductID": "FortiManager Cloud-FortiManager Cloud 7.6"
+                  "#text": "FortiManager Cloud 7.6.5",
+                  "@ProductID": "FortiManager Cloud-7.6.5"
                 }
               },
               {
-                "@Name": "FortiManager Cloud 7.4",
+                "@Name": "7.6.4",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager Cloud FortiManager Cloud 7.4",
-                  "@ProductID": "FortiManager Cloud-FortiManager Cloud 7.4"
+                  "#text": "FortiManager Cloud 7.6.4",
+                  "@ProductID": "FortiManager Cloud-7.6.4"
                 }
               },
               {
-                "@Name": "FortiManager Cloud 7.2",
+                "@Name": "7.6.3",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiManager Cloud FortiManager Cloud 7.2",
-                  "@ProductID": "FortiManager Cloud-FortiManager Cloud 7.2"
+                  "#text": "FortiManager Cloud 7.6.3",
+                  "@ProductID": "FortiManager Cloud-7.6.3"
+                }
+              },
+              {
+                "@Name": "7.6.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager Cloud 7.6.2",
+                  "@ProductID": "FortiManager Cloud-7.6.2"
                 }
               }
             ]
@@ -108,14 +148,19 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiManager-FortiManager 8.0",
-            "FortiManager-FortiManager 7.6",
-            "FortiManager-FortiManager 7.4",
-            "FortiManager-FortiManager 7.2",
-            "FortiManager Cloud-FortiManager Cloud 8.0",
-            "FortiManager Cloud-FortiManager Cloud 7.6",
-            "FortiManager Cloud-FortiManager Cloud 7.4",
-            "FortiManager Cloud-FortiManager Cloud 7.2"
+            "FortiManager-8.0.0",
+            "FortiManager-7.6.6",
+            "FortiManager-7.6.5",
+            "FortiManager-7.6.4",
+            "FortiManager-7.6.3",
+            "FortiManager-7.6.2",
+            "FortiManager-7.6.1",
+            "FortiManager-7.6.0",
+            "FortiManager Cloud-7.6.6",
+            "FortiManager Cloud-7.6.5",
+            "FortiManager Cloud-7.6.4",
+            "FortiManager Cloud-7.6.3",
+            "FortiManager Cloud-7.6.2"
           ]
         }
       },

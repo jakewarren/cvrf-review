@@ -13,35 +13,51 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiTokenAndroid 6.4",
+              "@Name": "6.2.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiTokenAndroid FortiTokenAndroid 6.4",
-                "@ProductID": "FortiTokenAndroid-FortiTokenAndroid 6.4"
+                "#text": "FortiTokenAndroid 6.2.0",
+                "@ProductID": "FortiTokenAndroid-6.2.0"
               }
             },
             {
-              "@Name": "FortiTokenAndroid 6.2",
+              "@Name": "6.1.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiTokenAndroid FortiTokenAndroid 6.2",
-                "@ProductID": "FortiTokenAndroid-FortiTokenAndroid 6.2"
+                "#text": "FortiTokenAndroid 6.1.0",
+                "@ProductID": "FortiTokenAndroid-6.1.0"
               }
             },
             {
-              "@Name": "FortiTokenAndroid 6.1",
+              "@Name": "5.2.3",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiTokenAndroid FortiTokenAndroid 6.1",
-                "@ProductID": "FortiTokenAndroid-FortiTokenAndroid 6.1"
+                "#text": "FortiTokenAndroid 5.2.3",
+                "@ProductID": "FortiTokenAndroid-5.2.3"
               }
             },
             {
-              "@Name": "FortiTokenAndroid 5.2",
+              "@Name": "5.2.2",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiTokenAndroid FortiTokenAndroid 5.2",
-                "@ProductID": "FortiTokenAndroid-FortiTokenAndroid 5.2"
+                "#text": "FortiTokenAndroid 5.2.2",
+                "@ProductID": "FortiTokenAndroid-5.2.2"
+              }
+            },
+            {
+              "@Name": "5.2.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiTokenAndroid 5.2.1",
+                "@ProductID": "FortiTokenAndroid-5.2.1"
+              }
+            },
+            {
+              "@Name": "5.2.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiTokenAndroid 5.2.0",
+                "@ProductID": "FortiTokenAndroid-5.2.0"
               }
             }
           ]
@@ -52,7 +68,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "5.0",
+          "BaseScoreV3": "5.5",
+          "TemporalScoreV3": "5.0",
           "VectorV3": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C"
         }
       },
@@ -60,10 +77,12 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiTokenAndroid-FortiTokenAndroid 6.4",
-            "FortiTokenAndroid-FortiTokenAndroid 6.2",
-            "FortiTokenAndroid-FortiTokenAndroid 6.1",
-            "FortiTokenAndroid-FortiTokenAndroid 5.2"
+            "FortiTokenAndroid-6.2.0",
+            "FortiTokenAndroid-6.1.0",
+            "FortiTokenAndroid-5.2.3",
+            "FortiTokenAndroid-5.2.2",
+            "FortiTokenAndroid-5.2.1",
+            "FortiTokenAndroid-5.2.0"
           ]
         }
       },
@@ -125,7 +144,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-05-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

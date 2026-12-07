@@ -13,35 +13,147 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiAuthenticator 8.0",
+              "@Name": "8.0.2",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiAuthenticator FortiAuthenticator 8.0",
-                "@ProductID": "FortiAuthenticator-FortiAuthenticator 8.0"
+                "#text": "FortiAuthenticator 8.0.2",
+                "@ProductID": "FortiAuthenticator-8.0.2"
               }
             },
             {
-              "@Name": "FortiAuthenticator 8.0",
+              "@Name": "8.0.0",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiAuthenticator FortiAuthenticator 8.0",
-                "@ProductID": "FortiAuthenticator-FortiAuthenticator 8.0"
+                "#text": "FortiAuthenticator 8.0.0",
+                "@ProductID": "FortiAuthenticator-8.0.0"
               }
             },
             {
-              "@Name": "FortiAuthenticator 6.6",
+              "@Name": "6.6.8",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiAuthenticator FortiAuthenticator 6.6",
-                "@ProductID": "FortiAuthenticator-FortiAuthenticator 6.6"
+                "#text": "FortiAuthenticator 6.6.8",
+                "@ProductID": "FortiAuthenticator-6.6.8"
               }
             },
             {
-              "@Name": "FortiAuthenticator 6.5",
+              "@Name": "6.6.7",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiAuthenticator FortiAuthenticator 6.5",
-                "@ProductID": "FortiAuthenticator-FortiAuthenticator 6.5"
+                "#text": "FortiAuthenticator 6.6.7",
+                "@ProductID": "FortiAuthenticator-6.6.7"
+              }
+            },
+            {
+              "@Name": "6.6.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.6.6",
+                "@ProductID": "FortiAuthenticator-6.6.6"
+              }
+            },
+            {
+              "@Name": "6.6.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.6.5",
+                "@ProductID": "FortiAuthenticator-6.6.5"
+              }
+            },
+            {
+              "@Name": "6.6.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.6.4",
+                "@ProductID": "FortiAuthenticator-6.6.4"
+              }
+            },
+            {
+              "@Name": "6.6.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.6.3",
+                "@ProductID": "FortiAuthenticator-6.6.3"
+              }
+            },
+            {
+              "@Name": "6.6.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.6.2",
+                "@ProductID": "FortiAuthenticator-6.6.2"
+              }
+            },
+            {
+              "@Name": "6.6.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.6.1",
+                "@ProductID": "FortiAuthenticator-6.6.1"
+              }
+            },
+            {
+              "@Name": "6.6.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.6.0",
+                "@ProductID": "FortiAuthenticator-6.6.0"
+              }
+            },
+            {
+              "@Name": "6.5.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.5.6",
+                "@ProductID": "FortiAuthenticator-6.5.6"
+              }
+            },
+            {
+              "@Name": "6.5.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.5.5",
+                "@ProductID": "FortiAuthenticator-6.5.5"
+              }
+            },
+            {
+              "@Name": "6.5.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.5.4",
+                "@ProductID": "FortiAuthenticator-6.5.4"
+              }
+            },
+            {
+              "@Name": "6.5.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.5.3",
+                "@ProductID": "FortiAuthenticator-6.5.3"
+              }
+            },
+            {
+              "@Name": "6.5.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.5.2",
+                "@ProductID": "FortiAuthenticator-6.5.2"
+              }
+            },
+            {
+              "@Name": "6.5.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.5.1",
+                "@ProductID": "FortiAuthenticator-6.5.1"
+              }
+            },
+            {
+              "@Name": "6.5.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiAuthenticator 6.5.0",
+                "@ProductID": "FortiAuthenticator-6.5.0"
               }
             }
           ]
@@ -52,7 +164,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "9.1",
+          "BaseScoreV3": "9.8",
+          "TemporalScoreV3": "9.1",
           "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
         }
       },
@@ -60,10 +173,24 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiAuthenticator-FortiAuthenticator 8.0",
-            "FortiAuthenticator-FortiAuthenticator 8.0",
-            "FortiAuthenticator-FortiAuthenticator 6.6",
-            "FortiAuthenticator-FortiAuthenticator 6.5"
+            "FortiAuthenticator-8.0.2",
+            "FortiAuthenticator-8.0.0",
+            "FortiAuthenticator-6.6.8",
+            "FortiAuthenticator-6.6.7",
+            "FortiAuthenticator-6.6.6",
+            "FortiAuthenticator-6.6.5",
+            "FortiAuthenticator-6.6.4",
+            "FortiAuthenticator-6.6.3",
+            "FortiAuthenticator-6.6.2",
+            "FortiAuthenticator-6.6.1",
+            "FortiAuthenticator-6.6.0",
+            "FortiAuthenticator-6.5.6",
+            "FortiAuthenticator-6.5.5",
+            "FortiAuthenticator-6.5.4",
+            "FortiAuthenticator-6.5.3",
+            "FortiAuthenticator-6.5.2",
+            "FortiAuthenticator-6.5.1",
+            "FortiAuthenticator-6.5.0"
           ]
         }
       },
@@ -125,7 +252,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-05-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

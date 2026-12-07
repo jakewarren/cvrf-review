@@ -14,27 +14,139 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiAP 7.6",
+                "@Name": "7.6.2",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAP FortiAP 7.6",
-                  "@ProductID": "FortiAP-FortiAP 7.6"
+                  "#text": "FortiAP 7.6.2",
+                  "@ProductID": "FortiAP-7.6.2"
                 }
               },
               {
-                "@Name": "FortiAP 7.4",
+                "@Name": "7.6.1",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAP FortiAP 7.4",
-                  "@ProductID": "FortiAP-FortiAP 7.4"
+                  "#text": "FortiAP 7.6.1",
+                  "@ProductID": "FortiAP-7.6.1"
                 }
               },
               {
-                "@Name": "FortiAP 7.2",
+                "@Name": "7.6.0",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAP FortiAP 7.2",
-                  "@ProductID": "FortiAP-FortiAP 7.2"
+                  "#text": "FortiAP 7.6.0",
+                  "@ProductID": "FortiAP-7.6.0"
+                }
+              },
+              {
+                "@Name": "7.4.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.4.5",
+                  "@ProductID": "FortiAP-7.4.5"
+                }
+              },
+              {
+                "@Name": "7.4.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.4.4",
+                  "@ProductID": "FortiAP-7.4.4"
+                }
+              },
+              {
+                "@Name": "7.4.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.4.3",
+                  "@ProductID": "FortiAP-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.4.2",
+                  "@ProductID": "FortiAP-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.4.1",
+                  "@ProductID": "FortiAP-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.4.0",
+                  "@ProductID": "FortiAP-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.7",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.2.7",
+                  "@ProductID": "FortiAP-7.2.7"
+                }
+              },
+              {
+                "@Name": "7.2.6",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.2.6",
+                  "@ProductID": "FortiAP-7.2.6"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.2.5",
+                  "@ProductID": "FortiAP-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.2.4",
+                  "@ProductID": "FortiAP-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.2.3",
+                  "@ProductID": "FortiAP-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.2.2",
+                  "@ProductID": "FortiAP-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.2.1",
+                  "@ProductID": "FortiAP-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP 7.2.0",
+                  "@ProductID": "FortiAP-7.2.0"
                 }
               },
               {
@@ -60,19 +172,91 @@
             "@Type": "Product Name",
             "Branch": [
               {
-                "@Name": "FortiAP-W2 7.4",
+                "@Name": "7.4.4",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAP-W2 FortiAP-W2 7.4",
-                  "@ProductID": "FortiAP-W2-FortiAP-W2 7.4"
+                  "#text": "FortiAP-W2 7.4.4",
+                  "@ProductID": "FortiAP-W2-7.4.4"
                 }
               },
               {
-                "@Name": "FortiAP-W2 7.2",
+                "@Name": "7.4.3",
                 "@Type": "Product Version",
                 "FullProductName": {
-                  "#text": "FortiAP-W2 FortiAP-W2 7.2",
-                  "@ProductID": "FortiAP-W2-FortiAP-W2 7.2"
+                  "#text": "FortiAP-W2 7.4.3",
+                  "@ProductID": "FortiAP-W2-7.4.3"
+                }
+              },
+              {
+                "@Name": "7.4.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.4.2",
+                  "@ProductID": "FortiAP-W2-7.4.2"
+                }
+              },
+              {
+                "@Name": "7.4.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.4.1",
+                  "@ProductID": "FortiAP-W2-7.4.1"
+                }
+              },
+              {
+                "@Name": "7.4.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.4.0",
+                  "@ProductID": "FortiAP-W2-7.4.0"
+                }
+              },
+              {
+                "@Name": "7.2.5",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.2.5",
+                  "@ProductID": "FortiAP-W2-7.2.5"
+                }
+              },
+              {
+                "@Name": "7.2.4",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.2.4",
+                  "@ProductID": "FortiAP-W2-7.2.4"
+                }
+              },
+              {
+                "@Name": "7.2.3",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.2.3",
+                  "@ProductID": "FortiAP-W2-7.2.3"
+                }
+              },
+              {
+                "@Name": "7.2.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.2.2",
+                  "@ProductID": "FortiAP-W2-7.2.2"
+                }
+              },
+              {
+                "@Name": "7.2.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.2.1",
+                  "@ProductID": "FortiAP-W2-7.2.1"
+                }
+              },
+              {
+                "@Name": "7.2.0",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAP-W2 7.2.0",
+                  "@ProductID": "FortiAP-W2-7.2.0"
                 }
               },
               {
@@ -92,7 +276,8 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "6.5",
+          "BaseScoreV3": "6.7",
+          "TemporalScoreV3": "6.2",
           "VectorV3": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
         }
       },
@@ -100,13 +285,36 @@
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiAP-FortiAP 7.6",
-            "FortiAP-FortiAP 7.4",
-            "FortiAP-FortiAP 7.2",
+            "FortiAP-7.6.2",
+            "FortiAP-7.6.1",
+            "FortiAP-7.6.0",
+            "FortiAP-7.4.5",
+            "FortiAP-7.4.4",
+            "FortiAP-7.4.3",
+            "FortiAP-7.4.2",
+            "FortiAP-7.4.1",
+            "FortiAP-7.4.0",
+            "FortiAP-7.2.7",
+            "FortiAP-7.2.6",
+            "FortiAP-7.2.5",
+            "FortiAP-7.2.4",
+            "FortiAP-7.2.3",
+            "FortiAP-7.2.2",
+            "FortiAP-7.2.1",
+            "FortiAP-7.2.0",
+            "FortiAP-W2-7.4.4",
+            "FortiAP-W2-7.4.3",
+            "FortiAP-W2-7.4.2",
+            "FortiAP-W2-7.4.1",
+            "FortiAP-W2-7.4.0",
+            "FortiAP-W2-7.2.5",
+            "FortiAP-W2-7.2.4",
+            "FortiAP-W2-7.2.3",
+            "FortiAP-W2-7.2.2",
+            "FortiAP-W2-7.2.1",
+            "FortiAP-W2-7.2.0",
             "FortiAP-FortiAP 7.0",
             "FortiAP-FortiAP 6.4",
-            "FortiAP-W2-FortiAP-W2 7.4",
-            "FortiAP-W2-FortiAP-W2 7.2",
             "FortiAP-W2-FortiAP-W2 7.0"
           ]
         }
@@ -169,7 +377,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-05-12T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },

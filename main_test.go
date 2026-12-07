@@ -48,6 +48,34 @@ func TestProductVulnerabilities(t *testing.T) {
 			cve:     "CVE-2026-121528",
 			want:    true,
 		},
+		{
+			name:    "FortiOS 7.0.14 has CVE-2025-67862, stored as a whole branch",
+			product: "FortiOS",
+			version: "7.0.14",
+			cve:     "CVE-2025-67862",
+			want:    true,
+		},
+		{
+			name:    "FortiOS 7.0.14 has CVE-2026-59839",
+			product: "FortiOS",
+			version: "7.0.14",
+			cve:     "CVE-2026-59839",
+			want:    true,
+		},
+		{
+			name:    "FortiOS 7.4.10 lacks CVE-2026-59839",
+			product: "FortiOS",
+			version: "7.4.10",
+			cve:     "CVE-2026-59839",
+			want:    false,
+		},
+		{
+			name:    "FortiOS 8.0.0 lacks CVE-2026-59839",
+			product: "FortiOS",
+			version: "8.0.0",
+			cve:     "CVE-2026-59839",
+			want:    false,
+		},
 	}
 
 	for _, tt := range tests {
@@ -72,6 +100,36 @@ func TestProductVulnerabilities(t *testing.T) {
 
 			if found != tt.want {
 				t.Fatalf("CVE %s affected=%v, want %v", tt.cve, found, tt.want)
+			}
+		})
+	}
+}
+
+func TestAffects(t *testing.T) {
+	tests := []struct {
+		name    string
+		ids     []string
+		product string
+		version string
+		want    bool
+	}{
+		{"exact version", []string{"FortiOS-7.0.14"}, "FortiOS", "7.0.14", true},
+		{"other version in the branch", []string{"FortiOS-7.0.14"}, "FortiOS", "7.0.15", false},
+		{"whole branch", []string{"FortiOS-FortiOS 7.0"}, "FortiOS", "7.0.14", true},
+		{"whole branch of a product with a space", []string{"FortiManager Cloud-FortiManager Cloud 7.4"}, "FortiManager Cloud", "7.4.3", true},
+		{"whole branch of a product with a hyphen", []string{"FortiAP-W2-FortiAP-W2 7.4"}, "FortiAP-W2", "7.4.1", true},
+		{"other whole branch", []string{"FortiOS-FortiOS 7.0"}, "FortiOS", "7.2.1", false},
+		{"whole branch 7.1 is not 7.10", []string{"FortiOS-FortiOS 7.1"}, "FortiOS", "7.10.1", false},
+		{"exact versions in 7.10 are not in 7.1", []string{"FortiOS-FortiOS 7.1", "FortiOS-7.10.1"}, "FortiOS", "7.1.2", true},
+		{"whole branch of another product", []string{"FortiProxy-FortiProxy 7.0"}, "FortiOS", "7.0.14", false},
+		{"exact versions win over their whole branch", []string{"FortiOS-FortiOS 7.0", "FortiOS-7.0.14"}, "FortiOS", "7.0.15", false},
+		{"exact versions in another branch", []string{"FortiOS-FortiOS 7.0", "FortiOS-7.2.1"}, "FortiOS", "7.0.15", true},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			if got := affects(tt.ids, tt.product, tt.version); got != tt.want {
+				t.Fatalf("affects(%q, %q, %q) = %v, want %v", tt.ids, tt.product, tt.version, got, tt.want)
 			}
 		})
 	}

@@ -13,27 +13,203 @@
           "@Type": "Product Name",
           "Branch": [
             {
-              "@Name": "FortiClientWindows 8.0",
+              "@Name": "7.4.7",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiClientWindows FortiClientWindows 8.0",
-                "@ProductID": "FortiClientWindows-FortiClientWindows 8.0"
+                "#text": "FortiClientWindows 7.4.7",
+                "@ProductID": "FortiClientWindows-7.4.7"
               }
             },
             {
-              "@Name": "FortiClientWindows 7.4",
+              "@Name": "7.4.6",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiClientWindows FortiClientWindows 7.4",
-                "@ProductID": "FortiClientWindows-FortiClientWindows 7.4"
+                "#text": "FortiClientWindows 7.4.6",
+                "@ProductID": "FortiClientWindows-7.4.6"
               }
             },
             {
-              "@Name": "FortiClientWindows 7.2",
+              "@Name": "7.4.5",
               "@Type": "Product Version",
               "FullProductName": {
-                "#text": "FortiClientWindows FortiClientWindows 7.2",
-                "@ProductID": "FortiClientWindows-FortiClientWindows 7.2"
+                "#text": "FortiClientWindows 7.4.5",
+                "@ProductID": "FortiClientWindows-7.4.5"
+              }
+            },
+            {
+              "@Name": "7.4.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.4.4",
+                "@ProductID": "FortiClientWindows-7.4.4"
+              }
+            },
+            {
+              "@Name": "7.4.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.4.3",
+                "@ProductID": "FortiClientWindows-7.4.3"
+              }
+            },
+            {
+              "@Name": "7.4.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.4.2",
+                "@ProductID": "FortiClientWindows-7.4.2"
+              }
+            },
+            {
+              "@Name": "7.4.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.4.1",
+                "@ProductID": "FortiClientWindows-7.4.1"
+              }
+            },
+            {
+              "@Name": "7.4.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.4.0",
+                "@ProductID": "FortiClientWindows-7.4.0"
+              }
+            },
+            {
+              "@Name": "7.2.16",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.16",
+                "@ProductID": "FortiClientWindows-7.2.16"
+              }
+            },
+            {
+              "@Name": "7.2.15",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.15",
+                "@ProductID": "FortiClientWindows-7.2.15"
+              }
+            },
+            {
+              "@Name": "7.2.14",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.14",
+                "@ProductID": "FortiClientWindows-7.2.14"
+              }
+            },
+            {
+              "@Name": "7.2.13",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.13",
+                "@ProductID": "FortiClientWindows-7.2.13"
+              }
+            },
+            {
+              "@Name": "7.2.12",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.12",
+                "@ProductID": "FortiClientWindows-7.2.12"
+              }
+            },
+            {
+              "@Name": "7.2.11",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.11",
+                "@ProductID": "FortiClientWindows-7.2.11"
+              }
+            },
+            {
+              "@Name": "7.2.10",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.10",
+                "@ProductID": "FortiClientWindows-7.2.10"
+              }
+            },
+            {
+              "@Name": "7.2.9",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.9",
+                "@ProductID": "FortiClientWindows-7.2.9"
+              }
+            },
+            {
+              "@Name": "7.2.8",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.8",
+                "@ProductID": "FortiClientWindows-7.2.8"
+              }
+            },
+            {
+              "@Name": "7.2.7",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.7",
+                "@ProductID": "FortiClientWindows-7.2.7"
+              }
+            },
+            {
+              "@Name": "7.2.6",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.6",
+                "@ProductID": "FortiClientWindows-7.2.6"
+              }
+            },
+            {
+              "@Name": "7.2.5",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.5",
+                "@ProductID": "FortiClientWindows-7.2.5"
+              }
+            },
+            {
+              "@Name": "7.2.4",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.4",
+                "@ProductID": "FortiClientWindows-7.2.4"
+              }
+            },
+            {
+              "@Name": "7.2.3",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.3",
+                "@ProductID": "FortiClientWindows-7.2.3"
+              }
+            },
+            {
+              "@Name": "7.2.2",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.2",
+                "@ProductID": "FortiClientWindows-7.2.2"
+              }
+            },
+            {
+              "@Name": "7.2.1",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.1",
+                "@ProductID": "FortiClientWindows-7.2.1"
+              }
+            },
+            {
+              "@Name": "7.2.0",
+              "@Type": "Product Version",
+              "FullProductName": {
+                "#text": "FortiClientWindows 7.2.0",
+                "@ProductID": "FortiClientWindows-7.2.0"
               }
             }
           ]
@@ -44,17 +220,48 @@
       "@Ordinal": "1",
       "CVSSScoreSets": {
         "ScoreSetV3": {
-          "BaseScoreV3": "4.7",
+          "BaseScoreV3": "5.1",
+          "TemporalScoreV3": "4.6",
           "VectorV3": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:H/E:P/RL:O/RC:C"
+        }
+      },
+      "Notes": {
+        "Note": {
+          "#text": "No",
+          "@Ordinal": "1",
+          "@Title": "Virtual Patch",
+          "@Type": "General"
         }
       },
       "ProductStatuses": {
         "Status": {
           "@Type": "Known Affected",
           "ProductID": [
-            "FortiClientWindows-FortiClientWindows 8.0",
-            "FortiClientWindows-FortiClientWindows 7.4",
-            "FortiClientWindows-FortiClientWindows 7.2"
+            "FortiClientWindows-7.4.7",
+            "FortiClientWindows-7.4.6",
+            "FortiClientWindows-7.4.5",
+            "FortiClientWindows-7.4.4",
+            "FortiClientWindows-7.4.3",
+            "FortiClientWindows-7.4.2",
+            "FortiClientWindows-7.4.1",
+            "FortiClientWindows-7.4.0",
+            "FortiClientWindows-7.2.16",
+            "FortiClientWindows-7.2.15",
+            "FortiClientWindows-7.2.14",
+            "FortiClientWindows-7.2.13",
+            "FortiClientWindows-7.2.12",
+            "FortiClientWindows-7.2.11",
+            "FortiClientWindows-7.2.10",
+            "FortiClientWindows-7.2.9",
+            "FortiClientWindows-7.2.8",
+            "FortiClientWindows-7.2.7",
+            "FortiClientWindows-7.2.6",
+            "FortiClientWindows-7.2.5",
+            "FortiClientWindows-7.2.4",
+            "FortiClientWindows-7.2.3",
+            "FortiClientWindows-7.2.2",
+            "FortiClientWindows-7.2.1",
+            "FortiClientWindows-7.2.0"
           ]
         }
       },
@@ -116,7 +323,7 @@
       "cvrf:RevisionHistory": {
         "cvrf:Revision": {
           "cvrf:Date": "2026-09-08T00:00:00",
-          "cvrf:Description": "Current version",
+          "cvrf:Description": "Initial publication",
           "cvrf:Number": "1"
         }
       },
