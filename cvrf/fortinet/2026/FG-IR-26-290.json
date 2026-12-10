@@ -1,0 +1,237 @@
+{
+  "cvrf:cvrfdoc": {
+    "@xmlns:cvrf": "http://docs.oasis-open.org/csaf/ns/csaf-cvrf/v1.2/cvrf",
+    "@xmlns:cvrf-common": "http://docs.oasis-open.org/csaf/ns/csaf-cvrf/v1.2/common",
+    "@xmlns:xsd": "http://www.w3.org/2001/XMLSchema",
+    "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+    "ProductTree": {
+      "Branch": {
+        "@Name": "Fortinet",
+        "@Type": "Vendor",
+        "Branch": [
+          {
+            "@Name": "FortiAnalyzer",
+            "@Type": "Product Name",
+            "Branch": [
+              {
+                "@Name": "8.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 8.0.2",
+                  "@ProductID": "FortiAnalyzer-8.0.2"
+                }
+              },
+              {
+                "@Name": "8.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 8.0.1",
+                  "@ProductID": "FortiAnalyzer-8.0.1"
+                }
+              },
+              {
+                "@Name": "7.6.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer 7.6.8",
+                  "@ProductID": "FortiAnalyzer-7.6.8"
+                }
+              }
+            ]
+          },
+          {
+            "@Name": "FortiAnalyzer Cloud",
+            "@Type": "Product Name",
+            "Branch": [
+              {
+                "@Name": "8.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer Cloud 8.0.2",
+                  "@ProductID": "FortiAnalyzer Cloud-8.0.2"
+                }
+              },
+              {
+                "@Name": "8.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer Cloud 8.0.1",
+                  "@ProductID": "FortiAnalyzer Cloud-8.0.1"
+                }
+              },
+              {
+                "@Name": "7.6.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiAnalyzer Cloud 7.6.8",
+                  "@ProductID": "FortiAnalyzer Cloud-7.6.8"
+                }
+              }
+            ]
+          },
+          {
+            "@Name": "FortiManager",
+            "@Type": "Product Name",
+            "Branch": [
+              {
+                "@Name": "8.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 8.0.2",
+                  "@ProductID": "FortiManager-8.0.2"
+                }
+              },
+              {
+                "@Name": "8.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 8.0.1",
+                  "@ProductID": "FortiManager-8.0.1"
+                }
+              },
+              {
+                "@Name": "7.6.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager 7.6.8",
+                  "@ProductID": "FortiManager-7.6.8"
+                }
+              }
+            ]
+          },
+          {
+            "@Name": "FortiManager Cloud",
+            "@Type": "Product Name",
+            "Branch": [
+              {
+                "@Name": "8.0.2",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager Cloud 8.0.2",
+                  "@ProductID": "FortiManager Cloud-8.0.2"
+                }
+              },
+              {
+                "@Name": "8.0.1",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager Cloud 8.0.1",
+                  "@ProductID": "FortiManager Cloud-8.0.1"
+                }
+              },
+              {
+                "@Name": "7.6.8",
+                "@Type": "Product Version",
+                "FullProductName": {
+                  "#text": "FortiManager Cloud 7.6.8",
+                  "@ProductID": "FortiManager Cloud-7.6.8"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Vulnerability": {
+      "@Ordinal": "1",
+      "CVSSScoreSets": {
+        "ScoreSetV3": {
+          "BaseScoreV3": "9.6",
+          "VectorV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
+        }
+      },
+      "Notes": {
+        "Note": {
+          "#text": "No",
+          "@Ordinal": "1",
+          "@Title": "Virtual Patch",
+          "@Type": "General"
+        }
+      },
+      "ProductStatuses": {
+        "Status": {
+          "@Type": "Known Affected",
+          "ProductID": [
+            "FortiAnalyzer-8.0.2",
+            "FortiAnalyzer-8.0.1",
+            "FortiAnalyzer-7.6.8",
+            "FortiAnalyzer Cloud-8.0.2",
+            "FortiAnalyzer Cloud-8.0.1",
+            "FortiAnalyzer Cloud-7.6.8",
+            "FortiManager-8.0.2",
+            "FortiManager-8.0.1",
+            "FortiManager-7.6.8",
+            "FortiManager Cloud-8.0.2",
+            "FortiManager Cloud-8.0.1",
+            "FortiManager Cloud-7.6.8"
+          ]
+        }
+      },
+      "References": {
+        "#text": "Reference>",
+        "@Type": "Self",
+        "Reference": {
+          "Description": "Authentication bypass in administrative interface",
+          "URL": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290"
+        }
+      },
+      "Title": "Authentication bypass in administrative interface",
+      "cvrf:CVE": "CVE-2026-147577"
+    },
+    "cvrf:Acknowledgments": {
+      "cvrf:Acknowledgment": {
+        "cvrf:Description": "Internally discovered and reported by Theo Leleu of Fortinet Product Security team."
+      }
+    },
+    "cvrf:DocumentNotes": {
+      "cvrf:Note": [
+        {
+          "#text": "An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: \"diagnose system filesystem list tmp\"",
+          "@Ordinal": "1",
+          "@Title": "Summary",
+          "@Type": "Summary"
+        },
+        {
+          "#text": "None",
+          "@Ordinal": "2",
+          "@Title": "Description",
+          "@Type": "General"
+        },
+        {
+          "#text": "Execute unauthorized code or commands",
+          "@Ordinal": "3",
+          "@Title": "Impact",
+          "@Type": "General"
+        },
+        {
+          "#text": "None",
+          "@Ordinal": "4",
+          "@Title": "Solutions",
+          "@Type": "General"
+        }
+      ]
+    },
+    "cvrf:DocumentPublisher": {
+      "@Type": "Vendor",
+      "cvrf:ContactDetails": "Fortinet PSIRT Contact:\n            Website: https://fortiguard.fortinet.com/faq/psirt-contact"
+    },
+    "cvrf:DocumentTitle": "Authentication bypass in administrative interface",
+    "cvrf:DocumentTracking": {
+      "cvrf:CurrentReleaseDate": "2026-12-09T00:00:00",
+      "cvrf:Identification": {
+        "cvrf:ID": "FG-IR-26-290"
+      },
+      "cvrf:InitialReleaseDate": "2026-12-09T00:00:00",
+      "cvrf:RevisionHistory": {
+        "cvrf:Revision": {
+          "cvrf:Date": "2026-12-09T00:00:00",
+          "cvrf:Description": "Initial publication",
+          "cvrf:Number": "1"
+        }
+      },
+      "cvrf:Status": "Final",
+      "cvrf:Version": "1"
+    },
+    "cvrf:DocumentType": "Fortinet PSIRT Advisories"
+  }
+}
